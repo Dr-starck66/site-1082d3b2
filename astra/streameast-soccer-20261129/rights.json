@@ -132,16 +132,16 @@
     },
     {
       "key": "pass",
-      "file": "Carli de Murga Passing the Ball - PHI vs AFG, September 12, 2023.png",
-      "artist": "Jethrude Hipolito",
-      "lic": "by-sa/4.0",
-      "alt": "A pass during the Philippines versus Afghanistan friendly, September 2023",
+      "file": "Football in Bloomington, Indiana, 1995.jpg",
+      "artist": "Rick Dikeman",
+      "lic": "by-sa/3.0",
+      "alt": "A soccer player advances past defenders in Bloomington, Indiana, 1995",
       "w": 1440,
-      "h": 1800,
-      "src": "/assets/soccer-20261129/pass.png",
-      "source": "https://commons.wikimedia.org/wiki/File:Carli_de_Murga_Passing_the_Ball_-_PHI_vs_AFG%2C_September_12%2C_2023.png",
-      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Carli_de_Murga_Passing_the_Ball_-_PHI_vs_AFG%2C_September_12%2C_2023.png/1920px-Carli_de_Murga_Passing_the_Ball_-_PHI_vs_AFG%2C_September_12%2C_2023.png"
+      "h": 980,
+      "src": "/assets/soccer-20261129/pass.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/1920px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg"
     },
     {
       "key": "sub-player",
