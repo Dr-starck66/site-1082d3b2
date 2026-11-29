@@ -1,0 +1,232 @@
+{
+  "photos": [
+    {
+      "key": "roquebrun",
+      "file": "Hills and vineyards, Roquebrun.jpg",
+      "artist": "Christian Ferrer",
+      "lic": "by-sa/4.0",
+      "alt": "Vineyards and hills above the Orb River near Roquebrun, Hérault, France",
+      "w": 1440,
+      "h": 900,
+      "src": "/blog/assets/wine-essentials-20261129/roquebrun.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hills_and_vineyards%2C_Roquebrun.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hills_and_vineyards%2C_Roquebrun.jpg/1920px-Hills_and_vineyards%2C_Roquebrun.jpg"
+    },
+    {
+      "key": "wine-pour",
+      "file": "Wine being poured into a glass.jpg",
+      "artist": "Fabio Ingrosso",
+      "lic": "by/2.0",
+      "alt": "Red wine being poured into a stemmed glass",
+      "w": 1440,
+      "h": 958,
+      "src": "/blog/assets/wine-essentials-20261129/wine-pour.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wine_being_poured_into_a_glass.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Wine_being_poured_into_a_glass.jpg/1920px-Wine_being_poured_into_a_glass.jpg"
+    },
+    {
+      "key": "cabrieres",
+      "file": "Vignes près du Pic de Vissou - October 2020.jpg",
+      "artist": "Christian Ferrer",
+      "lic": "by/4.0",
+      "alt": "Autumn vineyards at the foot of the Pic de Vissou, Cabrières, Languedoc",
+      "w": 1440,
+      "h": 900,
+      "src": "/blog/assets/wine-essentials-20261129/cabrieres.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vignes_pr%C3%A8s_du_Pic_de_Vissou_-_October_2020.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vignes_pr%C3%A8s_du_Pic_de_Vissou_-_October_2020.jpg/1920px-Vignes_pr%C3%A8s_du_Pic_de_Vissou_-_October_2020.jpg"
+    },
+    {
+      "key": "red-white",
+      "file": "Red and white wine 12-2015.jpg",
+      "artist": "A.Savin",
+      "lic": "by-sa/3.0",
+      "alt": "Two glasses showing the contrasting colors of red and white wine",
+      "w": 1440,
+      "h": 1440,
+      "src": "/blog/assets/wine-essentials-20261129/red-white.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_and_white_wine_12-2015.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Red_and_white_wine_12-2015.jpg/1920px-Red_and_white_wine_12-2015.jpg"
+    },
+    {
+      "key": "rose",
+      "file": "Rosé wine - July 2023 - Sarah Stierch 01.jpg",
+      "artist": "Missvain",
+      "lic": "by/4.0",
+      "alt": "A glass of rosé wine",
+      "w": 1440,
+      "h": 1080,
+      "src": "/blog/assets/wine-essentials-20261129/rose.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ros%C3%A9_wine_-_July_2023_-_Sarah_Stierch_01.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ros%C3%A9_wine_-_July_2023_-_Sarah_Stierch_01.jpg/1920px-Ros%C3%A9_wine_-_July_2023_-_Sarah_Stierch_01.jpg"
+    },
+    {
+      "key": "sparkling",
+      "file": "Glass of rosé sparkling wine - Sarah Stierch.jpg",
+      "artist": "Missvain",
+      "lic": "by/4.0",
+      "alt": "Rosé sparkling wine at Corner 103 in Sonoma, California",
+      "w": 1440,
+      "h": 1198,
+      "src": "/blog/assets/wine-essentials-20261129/sparkling.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Glass_of_ros%C3%A9_sparkling_wine_-_Sarah_Stierch.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Glass_of_ros%C3%A9_sparkling_wine_-_Sarah_Stierch.jpg/1920px-Glass_of_ros%C3%A9_sparkling_wine_-_Sarah_Stierch.jpg"
+    },
+    {
+      "key": "harvest",
+      "file": "Volunteering grape harvest and wine making, Domaine Rouge-Blue, Sainte-Cécile-les-Vignes, Côtes du Rhône, France, September 2020 - 345 (50523585092).jpg",
+      "artist": "Bruno Rijsman",
+      "lic": "by-sa/2.0",
+      "alt": "Grape harvest and winemaking at Domaine Rouge-Blue, southern Rhône, September 2020",
+      "w": 1440,
+      "h": 960,
+      "src": "/blog/assets/wine-essentials-20261129/harvest.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Volunteering_grape_harvest_and_wine_making%2C_Domaine_Rouge-Blue%2C_Sainte-C%C3%A9cile-les-Vignes%2C_C%C3%B4tes_du_Rh%C3%B4ne%2C_France%2C_September_2020_-_345_%2850523585092%29.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Volunteering_grape_harvest_and_wine_making%2C_Domaine_Rouge-Blue%2C_Sainte-C%C3%A9cile-les-Vignes%2C_C%C3%B4tes_du_Rh%C3%B4ne%2C_France%2C_September_2020_-_345_%2850523585092%29.jpg/1920px-Volunteering_grape_harvest_and_wine_making%2C_Domaine_Rouge-Blue%2C_Sainte-C%C3%A9cile-les-Vignes%2C_C%C3%B4tes_du_Rh%C3%B4ne%2C_France%2C_September_2020_-_345_%2850523585092%29.jpg"
+    },
+    {
+      "key": "tanks",
+      "file": "Stainless steel fermentation tanks for sparkling wine.jpg",
+      "artist": "Lynn B",
+      "lic": "by/2.0",
+      "alt": "Stainless steel winemaking tanks at Domaine Chandon, California",
+      "w": 1440,
+      "h": 1080,
+      "src": "/blog/assets/wine-essentials-20261129/tanks.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stainless_steel_fermentation_tanks_for_sparkling_wine.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Stainless_steel_fermentation_tanks_for_sparkling_wine.jpg/1920px-Stainless_steel_fermentation_tanks_for_sparkling_wine.jpg"
+    },
+    {
+      "key": "barrels",
+      "file": "Wine Cellar at Chateau Kirwan.jpg",
+      "artist": "Jon",
+      "lic": "by/2.0",
+      "alt": "Barrel room at Château Kirwan in Margaux, Bordeaux, France",
+      "w": 1440,
+      "h": 860,
+      "src": "/blog/assets/wine-essentials-20261129/barrels.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wine_Cellar_at_Chateau_Kirwan.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wine_Cellar_at_Chateau_Kirwan.jpg/1920px-Wine_Cellar_at_Chateau_Kirwan.jpg"
+    },
+    {
+      "key": "bottle-rack",
+      "file": "DZ6 0556 A sleek wine rack showcasing rows of assorted wine bottles stored horizontally labels and foil caps visible under soft cellar lighting.jpg",
+      "artist": "PattayaPatrol",
+      "lic": "by-sa/4.0",
+      "alt": "Wine bottles stored horizontally on a cellar rack",
+      "w": 1440,
+      "h": 958,
+      "src": "/blog/assets/wine-essentials-20261129/bottle-rack.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DZ6_0556_A_sleek_wine_rack_showcasing_rows_of_assorted_wine_bottles_stored_horizontally_labels_and_foil_caps_visible_under_soft_cellar_lighting.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DZ6_0556_A_sleek_wine_rack_showcasing_rows_of_assorted_wine_bottles_stored_horizontally_labels_and_foil_caps_visible_under_soft_cellar_lighting.jpg/1920px-DZ6_0556_A_sleek_wine_rack_showcasing_rows_of_assorted_wine_bottles_stored_horizontally_labels_and_foil_caps_visible_under_soft_cellar_lighting.jpg"
+    },
+    {
+      "key": "corks",
+      "file": "Wine bottle corks, Rostov-on-Don, Russia.jpg",
+      "artist": "Vyacheslav Argenberg",
+      "lic": "by/4.0",
+      "alt": "Natural cork stoppers used to close wine bottles",
+      "w": 1440,
+      "h": 957,
+      "src": "/blog/assets/wine-essentials-20261129/corks.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wine_bottle_corks%2C_Rostov-on-Don%2C_Russia.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Wine_bottle_corks%2C_Rostov-on-Don%2C_Russia.jpg/1920px-Wine_bottle_corks%2C_Rostov-on-Don%2C_Russia.jpg"
+    },
+    {
+      "key": "vault",
+      "file": "Wine was valuable then-just look at the secure storage! (27318152680).jpg",
+      "artist": "shankar s.",
+      "lic": "by/2.0",
+      "alt": "Historic Newman Wine Vaults in St John's, Newfoundland",
+      "w": 1440,
+      "h": 956,
+      "src": "/blog/assets/wine-essentials-20261129/vault.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wine_was_valuable_then-just_look_at_the_secure_storage%21_%2827318152680%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wine_was_valuable_then-just_look_at_the_secure_storage%21_%2827318152680%29.jpg/1920px-Wine_was_valuable_then-just_look_at_the_secure_storage%21_%2827318152680%29.jpg"
+    },
+    {
+      "key": "tasting-flight",
+      "file": "Wine tasting on Viking XPRS.jpg",
+      "artist": "JIP",
+      "lic": "by-sa/4.0",
+      "alt": "A tasting flight of small samples of red, white and rosé wine",
+      "w": 1440,
+      "h": 1080,
+      "src": "/blog/assets/wine-essentials-20261129/tasting-flight.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wine_tasting_on_Viking_XPRS.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Wine_tasting_on_Viking_XPRS.jpg/1920px-Wine_tasting_on_Viking_XPRS.jpg"
+    },
+    {
+      "key": "steak",
+      "file": "Zinfandel paired with Angus Ribeye.jpg",
+      "artist": "Don LaVange",
+      "lic": "by-sa/2.0",
+      "alt": "A red wine served with ribeye and vegetables",
+      "w": 1440,
+      "h": 964,
+      "src": "/blog/assets/wine-essentials-20261129/steak.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Zinfandel_paired_with_Angus_Ribeye.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Zinfandel_paired_with_Angus_Ribeye.jpg/1920px-Zinfandel_paired_with_Angus_Ribeye.jpg"
+    },
+    {
+      "key": "cheese",
+      "file": "Wine & cheese reception 0120 - MicroTAS 2007.jpg",
+      "artist": "Guillaume Paumier",
+      "lic": "by-sa/3.0",
+      "alt": "Wine and cheese served together at a reception",
+      "w": 1440,
+      "h": 964,
+      "src": "/blog/assets/wine-essentials-20261129/cheese.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wine_%26_cheese_reception_0120_-_MicroTAS_2007.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wine_%26_cheese_reception_0120_-_MicroTAS_2007.jpg/1920px-Wine_%26_cheese_reception_0120_-_MicroTAS_2007.jpg"
+    }
+  ],
+  "counts": [
+    {
+      "slug": "wine-essentials-guide",
+      "words": 918
+    },
+    {
+      "slug": "wine-types-red-white-rose-sparkling",
+      "words": 865
+    },
+    {
+      "slug": "how-wine-is-made-vineyard-to-bottle",
+      "words": 853
+    },
+    {
+      "slug": "wine-storage-serving-temperature",
+      "words": 862
+    },
+    {
+      "slug": "wine-tasting-for-beginners",
+      "words": 829
+    }
+  ],
+  "keyword": {
+    "term": "wine",
+    "market": "US",
+    "volume": 301000,
+    "kd": 35,
+    "globalVolume": 1000000,
+    "provider": "Seonio",
+    "source": "https://seonio.com/keyword/wine",
+    "date": "2026-11-29",
+    "threshold": "7/10 interpreted as 70/100"
+  }
+}
