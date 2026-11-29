@@ -1,0 +1,154 @@
+{
+  "photos": [
+    {
+      "id": 34634604,
+      "source": "https://www.pexels.com/photo/34634604/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Anderson Martins",
+      "caption": "Achterbahn in einem Freizeitpark unter Wolken",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 40445308,
+      "source": "https://www.pexels.com/photo/40445308/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Tom Shutkin",
+      "caption": "Hotelzimmer mit geöffnetem Reisekoffer",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 28823803,
+      "source": "https://www.pexels.com/photo/28823803/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Reisender mit Gepäck auf einem Bahnsteig",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 18545421,
+      "source": "https://www.pexels.com/photo/18545421/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Hotelhalle mit Gepäck und Pflanzen",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 6394556,
+      "source": "https://www.pexels.com/photo/6394556/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Reisekoffer im Flur eines Hotelzimmers",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 3923511,
+      "source": "https://www.pexels.com/photo/3923511/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Zwei Reisende mit Koffern in einem Hotelflur",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 7820376,
+      "source": "https://www.pexels.com/photo/7820376/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Mikhail Nilov",
+      "caption": "Hotelgast beim Einchecken an der Rezeption",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 12663057,
+      "source": "https://www.pexels.com/photo/12663057/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Reisekoffer und Kleidung im Hotelzimmer",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 3923507,
+      "source": "https://www.pexels.com/photo/3923507/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Reisende im Hotelflur mit Gepäck",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 16171631,
+      "source": "https://www.pexels.com/photo/16171631/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Reisender mit Koffer am Frankfurter Bahnhof",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 26443229,
+      "source": "https://www.pexels.com/photo/26443229/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Reisende mit Koffer auf einem Bahnsteig im Abendlicht",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 5617352,
+      "source": "https://www.pexels.com/photo/5617352/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Tourist mit Rollkoffer in einem Bahnhof",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 7368181,
+      "source": "https://www.pexels.com/photo/7368181/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Mutter und Tochter packen gemeinsam einen Koffer",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 9186152,
+      "source": "https://www.pexels.com/photo/9186152/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Offener Koffer mit ordentlich gefalteter Kleidung",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    },
+    {
+      "id": 4247718,
+      "source": "https://www.pexels.com/photo/4247718/",
+      "license": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "caption": "Paar bereitet gemeinsam Reisegepäck vor",
+      "classification": "illustrative not actual Phantasialand or hotel"
+    }
+  ],
+  "metric": {
+    "keyword": "phantasialand",
+    "market": "DE",
+    "volume": 673000,
+    "kd": 4,
+    "source": "OpenSEO/DataForSEO",
+    "date": "2026-11-29"
+  },
+  "wordCounts": [
+    {
+      "slug": "phantasialand",
+      "words": 887
+    },
+    {
+      "slug": "phantasialand-hotels",
+      "words": 818
+    },
+    {
+      "slug": "phantasialand-guenstige-hotels-bruehl-koeln",
+      "words": 868
+    },
+    {
+      "slug": "phantasialand-anreise-bahn-shuttle-parken",
+      "words": 794
+    },
+    {
+      "slug": "phantasialand-tickets-familie-budget",
+      "words": 764
+    }
+  ]
+}
