@@ -1,12 +1,13 @@
 {
-  "status": "DRAFT_NOT_DEPLOYED",
+  "status": "RELEASE_CANDIDATE",
   "keyword": {
     "term": "gladiator 2",
     "volume": 135000,
     "kd": 15,
     "source": "https://resources.clicks.so/top-websites/allocine.fr",
-    "market": "UNVERIFIED: report does not specify keyword country",
-    "checked": "2026-11-30"
+    "market": "Geographic scope unverified; French-language site report",
+    "checked": "2026-11-30",
+    "sourceDate": "2026-09"
   },
   "counts": [
     {
