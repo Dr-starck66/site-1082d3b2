@@ -1,0 +1,279 @@
+{
+  "photos": [
+    {
+      "key": "bain-bath",
+      "author": "Diliff, avec modifications (voir fiche)",
+      "lic": "by/2.5",
+      "alt": "Grand bassin du complexe des bains romains de Bath, Angleterre",
+      "w": 1920,
+      "h": 1616,
+      "src": "/assets/massage-antique-20261130/bain-bath.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa%2C_England_-_July_2006_edit3.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006_edit3.jpg/1920px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006_edit3.jpg"
+    },
+    {
+      "key": "balsamaire",
+      "author": "The Metropolitan Museum of Art, Open Access",
+      "lic": "cc0",
+      "alt": "Balsamaire romain en bronze orné de dépouilles de lion et d'hermès, fin du Ier-début du IIe siècle",
+      "w": 800,
+      "h": 800,
+      "src": "/assets/massage-antique-20261130/balsamaire.jpg",
+      "source": "https://www.metmuseum.org/art/collection/search/257867",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-24426-003.jpg"
+    },
+    {
+      "key": "vestiaire",
+      "author": "Luigi Bazzani",
+      "lic": "pd",
+      "alt": "Aquarelle ancienne du vestiaire des thermes de Stabies à Pompéi",
+      "w": 1536,
+      "h": 1200,
+      "src": "/assets/massage-antique-20261130/vestiaire.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Apodyterium_of_the_Stabian_Baths%2C_Pompeii_watercolor_by_Luigi_Bazzani.jpg",
+      "license": "",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Apodyterium_of_the_Stabian_Baths%2C_Pompeii_watercolor_by_Luigi_Bazzani.jpg"
+    },
+    {
+      "key": "caldarium",
+      "author": "Wknight94",
+      "lic": "by-sa/3.0",
+      "alt": "Vasque de marbre du caldarium des thermes du Forum de Pompéi",
+      "w": 1920,
+      "h": 1766,
+      "src": "/assets/massage-antique-20261130/caldarium.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pompeii_forum_baths_caldarium_basin.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pompeii_forum_baths_caldarium_basin.jpg/1920px-Pompeii_forum_baths_caldarium_basin.jpg"
+    },
+    {
+      "key": "hypocauste",
+      "author": "Kaboldy",
+      "lic": "by-sa/3.0",
+      "alt": "Vestiges du chauffage sous le sol d'un bain romain à Aquincum, Budapest",
+      "w": 960,
+      "h": 1280,
+      "src": "/assets/massage-antique-20261130/hypocauste.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aquincumi_furdo_padlofutessel.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Aquincumi_furdo_padlofutessel.jpg"
+    },
+    {
+      "key": "caracalla",
+      "author": "Rijksmuseum",
+      "lic": "cc0",
+      "alt": "Gravure historique des ruines des thermes de Caracalla à Rome",
+      "w": 1920,
+      "h": 1404,
+      "src": "/assets/massage-antique-20261130/caracalla.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_ru%C3%AFnes_van_de_thermen_van_Caracalla_Thermae_Caracallae_%28titel_op_object%29_Ruinarum_varii_prospectus_%28serietitel%29%2C_RP-P-1904-1833.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gezicht_op_de_ru%C3%AFnes_van_de_thermen_van_Caracalla_Thermae_Caracallae_%28titel_op_object%29_Ruinarum_varii_prospectus_%28serietitel%29%2C_RP-P-1904-1833.jpg/1920px-Gezicht_op_de_ru%C3%AFnes_van_de_thermen_van_Caracalla_Thermae_Caracallae_%28titel_op_object%29_Ruinarum_varii_prospectus_%28serietitel%29%2C_RP-P-1904-1833.jpg"
+    },
+    {
+      "key": "strigile-bronze",
+      "author": "The Metropolitan Museum of Art",
+      "lic": "cc0",
+      "alt": "Strigile romain en bronze portant une inscription, collection du Metropolitan Museum",
+      "w": 1920,
+      "h": 1136,
+      "src": "/assets/massage-antique-20261130/strigile-bronze.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_strigil_%28scraper%29_MET_DP20409.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/0/08/Bronze_strigil_%28scraper%29_MET_DP20409.jpg"
+    },
+    {
+      "key": "anneau",
+      "author": "The Metropolitan Museum of Art, Open Access",
+      "lic": "cc0",
+      "alt": "Anneau romain destiné à réunir des accessoires du bain, Ier-IIe siècle",
+      "w": 800,
+      "h": 800,
+      "src": "/assets/massage-antique-20261130/anneau.jpg",
+      "source": "https://www.metmuseum.org/art/collection/search/246910",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://images.metmuseum.org/CRDImages/gr/web-large/DP20389.jpg"
+    },
+    {
+      "key": "strigile-verre",
+      "author": "The Metropolitan Museum of Art, Open Access",
+      "lic": "cc0",
+      "alt": "Strigile romain en verre, IIIe-IVe siècle",
+      "w": 800,
+      "h": 800,
+      "src": "/assets/massage-antique-20261130/strigile-verre.jpg",
+      "source": "https://www.metmuseum.org/art/collection/search/248959",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://images.metmuseum.org/CRDImages/gr/web-large/DP107016.jpg"
+    },
+    {
+      "key": "pseudo-seneque",
+      "author": "Sculpteur antique inconnu, British Museum (voir fiche)",
+      "lic": "pd",
+      "alt": "Buste dit du Pseudo-Sénèque : identification ancienne abandonnée, ce n'est pas un portrait assuré de Sénèque",
+      "w": 1920,
+      "h": 2880,
+      "src": "/assets/massage-antique-20261130/pseudo-seneque.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pseudo-Seneca_BM_GR1962.8-24.1.jpg",
+      "license": "",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pseudo-Seneca_BM_GR1962.8-24.1.jpg/1920px-Pseudo-Seneca_BM_GR1962.8-24.1.jpg"
+    },
+    {
+      "key": "mosaique",
+      "author": "Tristan Surtel",
+      "lic": "by-sa/4.0",
+      "alt": "Mosaïque aux hippocampes conservée aux thermes de Bath",
+      "w": 1920,
+      "h": 1277,
+      "src": "/assets/massage-antique-20261130/mosaique.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mosaic_at_Roman_Baths.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mosaic_at_Roman_Baths.jpg/1920px-Mosaic_at_Roman_Baths.jpg"
+    },
+    {
+      "key": "salle-caracalla",
+      "author": "Rijksmuseum",
+      "lic": "cc0",
+      "alt": "Document graphique historique montrant la grande salle des thermes de Caracalla, postérieurs à Sénèque",
+      "w": 1920,
+      "h": 1106,
+      "src": "/assets/massage-antique-20261130/salle-caracalla.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ru%C3%AFnes_van_de_grote_zaal_van_de_Thermen_van_Caracalla%2C_Rome%2C_RP-P-BI-4113.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ru%C3%AFnes_van_de_grote_zaal_van_de_Thermen_van_Caracalla%2C_Rome%2C_RP-P-BI-4113.jpg/1920px-Ru%C3%AFnes_van_de_grote_zaal_van_de_Thermen_van_Caracalla%2C_Rome%2C_RP-P-BI-4113.jpg"
+    },
+    {
+      "key": "coupe-athlete",
+      "author": "The Metropolitan Museum of Art, Open Access",
+      "lic": "cc0",
+      "alt": "Fragment de coupe attique du Ve siècle avant notre ère évoquant le gymnase grec",
+      "w": 800,
+      "h": 800,
+      "src": "/assets/massage-antique-20261130/coupe-athlete.jpg",
+      "source": "https://www.metmuseum.org/art/collection/search/251252",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-18929-001.jpg"
+    },
+    {
+      "key": "palestre",
+      "author": "Mary Harrsch (voir fiche originale)",
+      "lic": "by-sa/4.0",
+      "alt": "Bâtiment voisin de la palestre des thermes de Stabies, Pompéi",
+      "w": 1167,
+      "h": 615,
+      "src": "/assets/massage-antique-20261130/palestre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Building_adjacent_to_the_palaestra_at_the_Stabian_Baths_with_reliefs_that_was_also_once_frescoed_Pompeii_Prowalk.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Building_adjacent_to_the_palaestra_at_the_Stabian_Baths_with_reliefs_that_was_also_once_frescoed_Pompeii_Prowalk.jpg"
+    },
+    {
+      "key": "lecythe",
+      "author": "The Metropolitan Museum of Art, Open Access",
+      "lic": "cc0",
+      "alt": "Lécythe attique à décor figuré, vase à huile du début du Ve siècle avant notre ère",
+      "w": 800,
+      "h": 800,
+      "src": "/assets/massage-antique-20261130/lecythe.jpg",
+      "source": "https://www.metmuseum.org/art/collection/search/254783",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://images.metmuseum.org/CRDImages/gr/web-large/DP119976.jpg"
+    }
+  ],
+  "counts": [
+    {
+      "slug": "massage-romain-histoire-thermes",
+      "words": 778
+    },
+    {
+      "slug": "thermes-romains-parcours-caldarium-hypocauste",
+      "words": 761
+    },
+    {
+      "slug": "strigile-huile-objets-bain-romain",
+      "words": 778
+    },
+    {
+      "slug": "seneque-lettre-86-bains-luxe",
+      "words": 840
+    },
+    {
+      "slug": "seneque-lettre-15-corps-exercice-moderation",
+      "words": 799
+    }
+  ],
+  "sources": [
+    [
+      "Sénèque, Lettres à Lucilius, lettre 15",
+      "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_15"
+    ],
+    [
+      "Sénèque, Lettres à Lucilius, lettre 86",
+      "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_86"
+    ],
+    [
+      "Roman Baths — le parcours des bains",
+      "https://www.romanbaths.co.uk/roman-bathing-complex-0"
+    ],
+    [
+      "Roman Baths — bien-être et pratiques antiques",
+      "https://www.romanbaths.co.uk/wellbeing-roman-baths"
+    ],
+    [
+      "Metropolitan Museum — flacon à huile et strigile",
+      "https://www.metmuseum.org/art/collection/search/249435"
+    ],
+    [
+      "Parc archéologique de Pompéi — recherches sur les thermes",
+      "https://pompeiisites.org/en/excavations-plan-en/stabian-baths-and-republican-baths/"
+    ],
+    [
+      "Parc archéologique de Pompéi — étude sur les saunas et le genre",
+      "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/public-saunas-in-the-stabian-baths-a-privilege-of-men/"
+    ],
+    [
+      "Metropolitan Museum — strigile en bronze",
+      "https://www.metmuseum.org/art/collection/search/244347"
+    ],
+    [
+      "Metropolitan Museum — anneau d'accessoires",
+      "https://www.metmuseum.org/art/collection/search/246910"
+    ],
+    [
+      "Metropolitan Museum — strigile en verre",
+      "https://www.metmuseum.org/art/collection/search/248959"
+    ],
+    [
+      "Metropolitan Museum — balsamaire romain",
+      "https://www.metmuseum.org/art/collection/search/257867"
+    ],
+    [
+      "Sociopoétiques — étude de la baignade chez Sénèque",
+      "https://revues-msh.uca.fr/sociopoetiques/index.php?id=1141"
+    ],
+    [
+      "Metropolitan Museum — coupe grecque",
+      "https://www.metmuseum.org/art/collection/search/251252"
+    ],
+    [
+      "Metropolitan Museum — lécythe grec",
+      "https://www.metmuseum.org/art/collection/search/254783"
+    ],
+    [
+      "Roman Baths — informations de visite",
+      "https://www.romanbaths.co.uk/visit"
+    ]
+  ],
+  "keyword": {
+    "term": "massage",
+    "market": "FR",
+    "volume": 550000,
+    "kd": 47,
+    "provider": "SE Ranking",
+    "source": "https://seranking.com/fr/blog/top-recherches-google/",
+    "sourceDate": "2025",
+    "currentMetrics": "UNVERIFIED",
+    "scope": "broad keyword, antique massage subtopic volume not quantified"
+  }
+}
