@@ -1,0 +1,211 @@
+{
+  "status": "DRAFT_NOT_DEPLOYED",
+  "keyword": {
+    "term": "gladiator 2",
+    "volume": 135000,
+    "kd": 15,
+    "source": "https://resources.clicks.so/top-websites/allocine.fr",
+    "market": "UNVERIFIED: report does not specify keyword country",
+    "checked": "2026-11-30"
+  },
+  "counts": [
+    {
+      "slug": "gladiator-2-film-histoire-rome",
+      "words": 647
+    },
+    {
+      "slug": "gladiator-2-vrais-gladiateurs-rome",
+      "words": 658
+    },
+    {
+      "slug": "gladiator-2-colisee-architecture-hypogee",
+      "words": 634
+    },
+    {
+      "slug": "gladiator-2-amphitheatres-nimes-arles-verone",
+      "words": 612
+    },
+    {
+      "slug": "gladiator-2-verifier-histoire-sources-chronologie",
+      "words": 640
+    }
+  ],
+  "photos": [
+    {
+      "name": "Rome Colosseum exterior 1.jpg",
+      "author": "Nicholas Hartmann",
+      "lic": "by-sa/4.0",
+      "alt": "Vue extérieure de l’amphithéâtre flavien à Rome",
+      "w": 1920,
+      "h": 1065,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Rome_Colosseum_exterior_1.jpg/1920px-Rome_Colosseum_exterior_1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_1.jpg"
+    },
+    {
+      "name": "Colosseum of Rome and Roman forum.jpg",
+      "author": "Wilfredor",
+      "lic": "zero/1.0",
+      "alt": "Le Colisée et le Forum romain dans leur environnement urbain",
+      "w": 1920,
+      "h": 1136,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Colosseum_of_Rome_and_Roman_forum.jpg/1920px-Colosseum_of_Rome_and_Roman_forum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg"
+    },
+    {
+      "name": "Arch Of Titus (51786722).jpeg",
+      "author": "Alessio Nastro Siniscalchi",
+      "lic": "by/3.0",
+      "alt": "Arc de Titus, monument de l’époque flavienne",
+      "w": 1280,
+      "h": 853,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Arch_Of_Titus_%2851786722%29.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arch_Of_Titus_%2851786722%29.jpeg"
+    },
+    {
+      "name": "Gladiators, fragment, Roman, 300-400 AD, marble and limestone mosaic - Galleria Borghese - Rome, Italy - DSC04925.jpg",
+      "author": "Daderot",
+      "lic": "pd",
+      "alt": "Fragment de mosaïque représentant des gladiateurs, IVe siècle, Galerie Borghèse",
+      "w": 1920,
+      "h": 1280,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gladiators%2C_fragment%2C_Roman%2C_300-400_AD%2C_marble_and_limestone_mosaic_-_Galleria_Borghese_-_Rome%2C_Italy_-_DSC04925.jpg/1920px-Gladiators%2C_fragment%2C_Roman%2C_300-400_AD%2C_marble_and_limestone_mosaic_-_Galleria_Borghese_-_Rome%2C_Italy_-_DSC04925.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gladiators%2C_fragment%2C_Roman%2C_300-400_AD%2C_marble_and_limestone_mosaic_-_Galleria_Borghese_-_Rome%2C_Italy_-_DSC04925.jpg"
+    },
+    {
+      "name": "Roman gladiator helmet found in the gladiator barracks in Pompeii 1st century CE.jpg",
+      "author": "Mary Harrsch",
+      "lic": "by-sa/4.0",
+      "alt": "Casque de gladiateur découvert à Pompéi, Ier siècle",
+      "w": 1920,
+      "h": 2560,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Roman_gladiator_helmet_found_in_the_gladiator_barracks_in_Pompeii_1st_century_CE.jpg/1920px-Roman_gladiator_helmet_found_in_the_gladiator_barracks_in_Pompeii_1st_century_CE.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_gladiator_helmet_found_in_the_gladiator_barracks_in_Pompeii_1st_century_CE.jpg"
+    },
+    {
+      "name": "Colosseum interior 2012.jpg",
+      "author": "Colin",
+      "lic": "by-sa/3.0",
+      "alt": "Vue intérieure du Colisée, photographie de 2012",
+      "w": 1920,
+      "h": 1267,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Colosseum_interior_2012.jpg/1920px-Colosseum_interior_2012.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Colosseum_interior_2012.jpg"
+    },
+    {
+      "name": "Hypogeum of the Colosseum seen from above, Rome.jpg",
+      "author": "Wilfredor",
+      "lic": "zero/1.0",
+      "alt": "Vue plongeante sur les installations souterraines du Colisée",
+      "w": 1920,
+      "h": 1280,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hypogeum_of_the_Colosseum_seen_from_above%2C_Rome.jpg/1920px-Hypogeum_of_the_Colosseum_seen_from_above%2C_Rome.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above%2C_Rome.jpg"
+    },
+    {
+      "name": "Corridors of the Colosseum hypogeum.jpg",
+      "author": "Wilfredor",
+      "lic": "zero/1.0",
+      "alt": "Couloirs et structures de l’hypogée",
+      "w": 1920,
+      "h": 2223,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Corridors_of_the_Colosseum_hypogeum.jpg/1920px-Corridors_of_the_Colosseum_hypogeum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Corridors_of_the_Colosseum_hypogeum.jpg"
+    },
+    {
+      "name": "Interior of the Colosseum in Rome (2025-12-18, DLTL6182).jpg",
+      "author": "Ludovic Delot",
+      "lic": "by-sa/4.0",
+      "alt": "Détail architectural de l’intérieur du Colisée, décembre 2025",
+      "w": 1920,
+      "h": 2880,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Interior_of_the_Colosseum_in_Rome_%282025-12-18%2C_DLTL6182%29.jpg/1920px-Interior_of_the_Colosseum_in_Rome_%282025-12-18%2C_DLTL6182%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Colosseum_in_Rome_%282025-12-18%2C_DLTL6182%29.jpg"
+    },
+    {
+      "name": "Arenes de Nimes (18).jpg",
+      "author": "Krzysztof Golik",
+      "lic": "by-sa/4.0",
+      "alt": "Amphithéâtre romain de Nîmes",
+      "w": 1920,
+      "h": 801,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Arenes_de_Nimes_%2818%29.jpg/1920px-Arenes_de_Nimes_%2818%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arenes_de_Nimes_%2818%29.jpg"
+    },
+    {
+      "name": "Arles Amphitheatre, Arles, France.jpg",
+      "author": "Bokeby",
+      "lic": "by-sa/3.0",
+      "alt": "Arènes d’Arles, amphithéâtre antique",
+      "w": 1920,
+      "h": 1280,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Arles_Amphitheatre%2C_Arles%2C_France.jpg/1920px-Arles_Amphitheatre%2C_Arles%2C_France.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arles_Amphitheatre%2C_Arles%2C_France.jpg"
+    },
+    {
+      "name": "Verona Arena 04.jpg",
+      "author": "Zairon",
+      "lic": "by-sa/4.0",
+      "alt": "Arènes de Vérone en Italie",
+      "w": 1920,
+      "h": 1126,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Verona_Arena_04.jpg/1920px-Verona_Arena_04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Verona_Arena_04.jpg"
+    },
+    {
+      "name": "Cole Thomas Interior of the Colosseum Rome 1832.jpg",
+      "author": "Thomas Cole",
+      "lic": "pd",
+      "alt": "Thomas Cole, représentation de l’intérieur du Colisée, 1832",
+      "w": 1000,
+      "h": 549,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cole_Thomas_Interior_of_the_Colosseum_Rome_1832.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_Interior_of_the_Colosseum_Rome_1832.jpg"
+    },
+    {
+      "name": "Isaac Weld - Interior Colosseum, Rome - B1981.25.2931 - Yale Center for British Art.jpg",
+      "author": "Isaac Weld",
+      "lic": "zero/1.0",
+      "alt": "Vue historique de l’intérieur du Colisée, collection Yale Center for British Art",
+      "w": 1920,
+      "h": 1269,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Isaac_Weld_-_Interior_Colosseum%2C_Rome_-_B1981.25.2931_-_Yale_Center_for_British_Art.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Isaac_Weld_-_Interior_Colosseum%2C_Rome_-_B1981.25.2931_-_Yale_Center_for_British_Art.jpg"
+    },
+    {
+      "name": "Cross Colosseum Rome Italy.jpg",
+      "author": "Jebulon",
+      "lic": "zero/1.0",
+      "alt": "Croix commémorative installée au Colisée, témoignage de sa réinterprétation post-antique",
+      "w": 1920,
+      "h": 2885,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cross_Colosseum_Rome_Italy.jpg/1920px-Cross_Colosseum_Rome_Italy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cross_Colosseum_Rome_Italy.jpg"
+    }
+  ],
+  "sources": [
+    [
+      "Paramount, fiche officielle de Gladiator II",
+      "https://paramountglobalcontent.com/title/gladiator-sequel"
+    ],
+    [
+      "Tourisme Rome, amphithéâtre flavien",
+      "https://www.turismoroma.it/en/node/1155"
+    ],
+    [
+      "Sénèque, Lettres à Lucilius, lettre VII",
+      "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_7"
+    ],
+    [
+      "Entretien avec l’historien Jérôme France sur Macrin",
+      "https://www.allocine.fr/article/fichearticle_gen_carticle%3D1000115666.html"
+    ],
+    [
+      "Parc archéologique de Pompéi",
+      "https://pompeiisites.org/en/"
+    ],
+    [
+      "Arènes de Nîmes, site officiel",
+      "https://www.arenes-nimes.com/"
+    ]
+  ]
+}
