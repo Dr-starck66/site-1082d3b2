@@ -37,9 +37,9 @@
     const view = frame.contentWindow;
     const images = [];
     for (const img of doc.querySelectorAll('article img')) {
-      img.scrollIntoView({block:'center'});
+      img.scrollIntoView({block:'center', inline:'nearest', behavior:'instant'});
       await timeout(img.decode(), 4000);
-      await new Promise(resolve => view.requestAnimationFrame(resolve));
+      await new Promise(resolve => view.requestAnimationFrame(() => view.requestAnimationFrame(resolve)));
       const bounds = img.getBoundingClientRect();
       const state = view.getComputedStyle(img);
       const center = doc.elementFromPoint(bounds.left + bounds.width/2, bounds.top + bounds.height/2);
