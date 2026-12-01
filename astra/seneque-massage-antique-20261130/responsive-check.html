@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Vérification du lot Sénèque</title>
+  <style>body{margin:12px;font:14px system-ui}iframe{display:block;border:0;height:850px}pre{white-space:pre-wrap}</style>
+</head>
+<body>
+<button id="run" type="button">Vérifier les cinq articles</button>
+<output id="status">Prêt</output>
+<iframe id="article" title="Article de Sénèque"></iframe>
+<pre id="proof"></pre>
+<script type="module">
+  const slugs = [
+    'massage-romain-histoire-thermes',
+    'thermes-romains-parcours-caldarium-hypocauste',
+    'strigile-huile-objets-bain-romain',
+    'seneque-lettre-86-bains-luxe',
+    'seneque-lettre-15-corps-exercice-moderation',
+  ];
+  const frame = document.querySelector('#article');
+  const status = document.querySelector('#status');
+  const proof = document.querySelector('#proof');
+  const button = document.querySelector('#run');
+  const timeout = (operation, ms) => Promise.race([
+    operation,
+    new Promise((_, reject) => setTimeout(() => reject(new Error('Délai dépassé')), ms)),
+  ]);
+  async function check(slug, width) {
+    frame.width = width;
+    await timeout(new Promise(resolve => {
+      frame.addEventListener('load', resolve, {once:true});
+      frame.src = '/' + slug + '/?viewport=' + width;
+    }), 4000);
+    const doc = frame.contentDocument;
+    const view = frame.contentWindow;
+    const images = [];
+    for (const img of doc.querySelectorAll('article img')) {
+      img.scrollIntoView({block:'center'});
+      await timeout(img.decode(), 4000);
+      await new Promise(resolve => view.requestAnimationFrame(resolve));
+      const bounds = img.getBoundingClientRect();
+      const state = view.getComputedStyle(img);
+      const center = doc.elementFromPoint(bounds.left + bounds.width/2, bounds.top + bounds.height/2);
+      images.push({
+        path: img.getAttribute('src'),
+        width: img.naturalWidth,
+        height: img.naturalHeight,
+        renderedWidth: Math.round(bounds.width),
+        renderedHeight: Math.round(bounds.height),
+        visible: img.complete && state.visibility === 'visible' && state.display !== 'none'
+          && bounds.width >= 150 && bounds.height >= 80 && center === img,
+      });
+    }
+    return {
+      slug,
+      requestedWidth: width,
+      width: view.innerWidth,
+      overflow: doc.documentElement.scrollWidth > view.innerWidth,
+      images,
+    };
+  }
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    status.value = 'En cours';
+    const results = [];
+    for (const width of [390,1280]) {
+      for (const slug of slugs) {
+        try { results.push(await check(slug, width)); }
+        catch (error) { results.push({slug, requestedWidth:width, error:String(error)}); }
+      }
+    }
+    proof.textContent = JSON.stringify(results);
+    const valid = row => row.width === row.requestedWidth && !row.overflow && row.images?.length === 3
+      && row.images[0].width >= 1200 && row.images[0].height >= 630 && row.images.every(image => image.visible);
+    status.value = results.every(valid) ? 'PASS' : 'FAIL';
+    button.disabled = false;
+  });
+</script>
+</body>
+</html>
