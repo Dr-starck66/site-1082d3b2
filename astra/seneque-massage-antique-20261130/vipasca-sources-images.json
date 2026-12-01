@@ -1,0 +1,80 @@
+{
+  "status": "PREPARED",
+  "canonical": "https://seneque.info/prix-entree-thermes-romains-vipasca/",
+  "sources": [
+    {
+      "url": "https://ojs.letras.up.pt/index.php/tae/article/download/9706/8903",
+      "text": "Maria Pilar Miguel dos Reis, étude du tarif de Vipasca, p. 143–145",
+      "support": "Lecture de Vipasca I, demi-as et as, exemptions et parallèle avec Rome"
+    },
+    {
+      "url": "https://www.uv.es/girha/documentos/Documentaci%C3%B3n%20de%20Historia%20de%20Espa%C3%B1a%20Antigua.pdf#page=49",
+      "text": "Universitat de València, dossier d’histoire ancienne, traduction de Vipasca I, § 3",
+      "support": "Contrat, horaires et circulation de l’eau"
+    },
+    {
+      "url": "https://pompeiisites.org/en/excavations-plan-en/stabian-baths-and-republican-baths/",
+      "text": "Parc archéologique de Pompéi, recherches sur les thermes de Stabies et les thermes républicains",
+      "support": "Équipements et évolution de thermes qui n’ont pas le même contexte que Vipasca"
+    }
+  ],
+  "photos": [
+    {
+      "key": "bain-bath",
+      "author": "Diliff, avec modifications (voir fiche)",
+      "lic": "by/2.5",
+      "alt": "Grand bassin du complexe des bains romains de Bath, Angleterre",
+      "w": 1600,
+      "h": 900,
+      "src": "/assets/massage-antique-20261130/bain-bath.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa%2C_England_-_July_2006_edit3.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006_edit3.jpg/1920px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006_edit3.jpg",
+      "format": "image/webp",
+      "role": "cover",
+      "adjustments": "Recadrage 16:9 et compression WebP",
+      "originalSha256": "0ed7b4f54834c00e3e3a21227ccae048a60f84a4176520e552f2d0ae70436bf2",
+      "sha256": "856fb2f353ffd20bb0e45e4a08a9ede1b649945bf0d49550080c4b950d636eaf",
+      "bytes": 238794
+    },
+    {
+      "key": "caldarium",
+      "author": "Wknight94",
+      "lic": "by-sa/3.0",
+      "alt": "Vasque de marbre du caldarium des thermes du Forum de Pompéi",
+      "w": 1600,
+      "h": 900,
+      "src": "/assets/massage-antique-20261130/caldarium.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pompeii_forum_baths_caldarium_basin.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pompeii_forum_baths_caldarium_basin.jpg/1920px-Pompeii_forum_baths_caldarium_basin.jpg",
+      "format": "image/webp",
+      "role": "cover",
+      "adjustments": "Recadrage 16:9 et compression WebP",
+      "originalSha256": "0721914807016b5390b2e203cfc796ec28c8ae57e22cc99edef8a7899323840b",
+      "sha256": "96a985fb3df1bb5cfaf555adf9932a407d12adb0721be74de93abd4cf5fd039f",
+      "bytes": 152918
+    },
+    {
+      "key": "hypocauste",
+      "author": "Kaboldy",
+      "lic": "by-sa/3.0",
+      "alt": "Vestiges du chauffage sous le sol d'un bain romain à Aquincum, Budapest",
+      "w": 720,
+      "h": 960,
+      "src": "/assets/massage-antique-20261130/hypocauste.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aquincumi_furdo_padlofutessel.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Aquincumi_furdo_padlofutessel.jpg",
+      "format": "image/webp",
+      "role": "body",
+      "adjustments": "Réduction et compression WebP",
+      "originalSha256": "e5ca3adad867bef9bd7d1e46b38f20b1a8f96c7d81ff12bd0edac97838a96fd8",
+      "sha256": "a5b00fec7183c93a162172b20d780d2508705527a2dfd19b02fb43a4bc2162c7",
+      "bytes": 132066
+    }
+  ],
+  "subject": "Combien coûtait l’entrée aux thermes romains ? Les tarifs de Vipasca",
+  "byline": "Sénèque & les Plaisirs",
+  "sourceRunDate": "2026-12-01"
+}
