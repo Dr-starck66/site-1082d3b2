@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02",
+  "origin": "INTERACTIVE",
+  "domain": "avocat-belgique.com",
+  "status": "PASS_PUBLIC_HTTP",
+  "scope": "publication of five Dutch pension guides; HTML and HTTP checked, Google indexing not established",
+  "sourceBranch": "astra/pensioen-nl-20261202",
+  "sourceCommit": "8363679f1f379dcf1a51a9fa9d0038837030aaa8",
+  "immutableHtmlCommit": "179795b0cdbb66436bf22946cb9c3c3a25b83ca7",
+  "routingPrevious": "e75e769d-3162-46c3-916e-59794956ea7a",
+  "routingLive": "2a01b0fb-3abc-4a76-b6d2-1fd6e2ca5f16",
+  "checks": [
+    {
+      "url": "https://avocat-belgique.com/nl/pensioen-belgie/",
+      "http": 200,
+      "bodyWordsIncludingSources": 2855,
+      "canonicalSelf": true,
+      "metaRobots": "index,follow,max-image-preview:large",
+      "allFourRelatedLinks": true
+    },
+    {
+      "url": "https://avocat-belgique.com/nl/pensioenleeftijd-belgie/",
+      "http": 200,
+      "bodyWordsIncludingSources": 2692,
+      "canonicalSelf": true,
+      "metaRobots": "index,follow,max-image-preview:large",
+      "allFourRelatedLinks": true
+    },
+    {
+      "url": "https://avocat-belgique.com/nl/pensioen-berekenen-belgie/",
+      "http": 200,
+      "bodyWordsIncludingSources": 2688,
+      "canonicalSelf": true,
+      "metaRobots": "index,follow,max-image-preview:large",
+      "allFourRelatedLinks": true
+    },
+    {
+      "url": "https://avocat-belgique.com/nl/vervroegd-pensioen-2027/",
+      "http": 200,
+      "bodyWordsIncludingSources": 2786,
+      "canonicalSelf": true,
+      "metaRobots": "index,follow,max-image-preview:large",
+      "allFourRelatedLinks": true
+    },
+    {
+      "url": "https://avocat-belgique.com/nl/pensioenbeslissing-betwisten/",
+      "http": 200,
+      "bodyWordsIncludingSources": 2889,
+      "canonicalSelf": true,
+      "metaRobots": "index,follow,max-image-preview:large",
+      "allFourRelatedLinks": true
+    }
+  ],
+  "homeNl": {
+    "http": 200,
+    "existingHrefCount": 62,
+    "newLinks": 5,
+    "bytePreservationBeforeInsertion": true
+  },
+  "sitemap": {
+    "http": 200,
+    "oldUrls": 202,
+    "newUrls": 207,
+    "oldUrlsPreserved": true
+  },
+  "historicChecks": [
+    {
+      "url": "https://avocat-belgique.com/",
+      "http": 200
+    },
+    {
+      "url": "https://avocat-belgique.com/nl/verkeersboete-opzoeken-pv-nummer-fraude-belgie/",
+      "http": 200
+    }
+  ],
+  "routes": {
+    "old": 31,
+    "new": 36,
+    "unchanged": 29,
+    "changed": 2,
+    "added": 5
+  },
+  "rapidIndexer": {
+    "status": "NOT_SUBMITTED",
+    "reason": "existing bridge protected by SSO; public endpoint not accessible; no credits or submissions confirmed"
+  },
+  "seoDifficulty": "UNVERIFIED; user explicitly approved topic notwithstanding unknown difficulty",
+  "neon": "not written",
+  "googleIndexing": "UNVERIFIED",
+  "visualBrowser": "UNVERIFIED",
+  "method": "Vercel project route promotion and independent Firecrawl HTTP/raw HTML fetch; no new Vercel build"
+}
