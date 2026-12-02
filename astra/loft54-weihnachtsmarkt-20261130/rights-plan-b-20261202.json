@@ -1,0 +1,57 @@
+{
+  "photos": [
+    {
+      "key": "berlin",
+      "file": "Weihnachtszauber-Gendarmenmarkt-Berlin2016-Weihnachtsmarkt.jpg",
+      "artist": "Andreas Trojak",
+      "lic": "by/2.0",
+      "alt": "Weihnachtsmarkt am Berliner Gendarmenmarkt 2016",
+      "w": 1440,
+      "h": 960,
+      "src": "/assets/weihnachtsmarkt-20261130/plan-b-20261202-cover.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Weihnachtszauber-Gendarmenmarkt-Berlin2016-Weihnachtsmarkt.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Weihnachtszauber-Gendarmenmarkt-Berlin2016-Weihnachtsmarkt.jpg/1920px-Weihnachtszauber-Gendarmenmarkt-Berlin2016-Weihnachtsmarkt.jpg",
+      "changes": "In WebP konvertiert und im Format 3:2 zugeschnitten."
+    },
+    {
+      "key": "cafe",
+      "file": "Lübeck, Marzipancafe Niederegger, Breite Straße 89 (Baujahr 1948).jpg",
+      "artist": "Rolf Kranz",
+      "lic": "by-sa/4.0",
+      "alt": "Festlich geschmücktes Café Niederegger in Lübeck",
+      "w": 1920,
+      "h": 1441,
+      "src": "/assets/weihnachtsmarkt-20261130/cafe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck%2C_Marzipancafe_Niederegger%2C_Breite_Stra%C3%9Fe_89_%28Baujahr_1948%29.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/L%C3%BCbeck%2C_Marzipancafe_Niederegger%2C_Breite_Stra%C3%9Fe_89_%28Baujahr_1948%29.jpg/1920px-L%C3%BCbeck%2C_Marzipancafe_Niederegger%2C_Breite_Stra%C3%9Fe_89_%28Baujahr_1948%29.jpg"
+    },
+    {
+      "key": "nuernberg",
+      "file": "Christkindlesm2.JPG",
+      "artist": "Stoschmidt",
+      "lic": "by-sa/3.0",
+      "alt": "Christkindlesmarkt in Nürnberg, Archivaufnahme",
+      "w": 1920,
+      "h": 1440,
+      "src": "/assets/weihnachtsmarkt-20261130/nuernberg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Christkindlesm2.JPG",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Christkindlesm2.JPG/1920px-Christkindlesm2.JPG"
+    }
+  ],
+  "coverOriginal": "https://loft54.club/assets/weihnachtsmarkt-20261130/berlin.jpg",
+  "coverTransform": {
+    "width": 1440,
+    "height": 960,
+    "mime": "image/webp"
+  },
+  "sources": [
+    "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html",
+    "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/unwetter_node.html",
+    "https://www.polizei-beratung.de/themen-und-tipps/gefahren-im-internet/online-dating/",
+    "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinedienste/singleboersen-12-tipps-fuer-die-partnersuche-im-netz-23039"
+  ],
+  "originalNoticesVerified": true
+}
