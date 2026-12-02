@@ -17,25 +17,25 @@
     "title": "FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
     "category": "credit-debt"
   },
-  "slug": "ftc-says-it-removed-19-imposter-websites-and-secured-more-than-80-million-in-consumer-redr",
-  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-says-it-removed-19-imposter-websites-and-secured-more-than-80-million-in-consumer-redr.md",
+  "slug": "ftc-says-it-removed-19-imposter-websites-as-scam-enforcement-continues",
+  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-says-it-removed-19-imposter-websites-as-scam-enforcement-continues.md",
   "evidence": [
     {
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-highlights-efforts-combat-imposter-scams-protect-consumers",
-      "sha256": "859b25471a346891e9da3fa6c42fd35ac32704d0ddae04e7de54bb98cbaafd60",
+      "sha256": "8e5b8ca5eaba14afa14decfcb63f86ae582ef30d2c961c6ea0157c7a8c21f0fd",
       "official": true
     },
     {
       "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/",
-      "sha256": "ff92fcde3a29fec7556ee915b8417094785e8bc5e6472ce3614f16a02502fef6",
+      "sha256": "936a21f3a0682a0157b5da5af0d7fabe112eab5f73404e55aea281a4ec702479",
       "official": true
     },
     {
       "url": "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
-      "sha256": "41127b16202ed1f4c35c5456c556c8a61b61b0a77d10b3ac2617e1649218db85",
+      "sha256": "c2376fe5bf36a79723f831f87d06a8952c7c4cf3db1bef5064dc9fca4837e57e",
       "official": true
     }
   ],
-  "words": 893,
-  "createdAt": "2026-12-02T15:34:44.932Z"
+  "words": 737,
+  "createdAt": "2026-12-02T17:40:22.333Z"
 }
