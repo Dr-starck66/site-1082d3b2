@@ -17,12 +17,12 @@
     "title": "FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
     "category": "credit-debt"
   },
-  "slug": "ftc-says-it-removed-19-imposter-websites-as-scam-enforcement-continues",
-  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-says-it-removed-19-imposter-websites-as-scam-enforcement-continues.md",
+  "slug": "ftc-highlights-efforts-to-combat-imposter-scams-and-protect-consumers",
+  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-highlights-efforts-to-combat-imposter-scams-and-protect-consumers.md",
   "evidence": [
     {
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-highlights-efforts-combat-imposter-scams-protect-consumers",
-      "sha256": "8e5b8ca5eaba14afa14decfcb63f86ae582ef30d2c961c6ea0157c7a8c21f0fd",
+      "sha256": "33c58abc2affec8407f423c210159b7a5e90cd5d45e47fcefc9e738ac778d090",
       "official": true
     },
     {
@@ -36,6 +36,6 @@
       "official": true
     }
   ],
-  "words": 737,
-  "createdAt": "2026-12-02T17:40:22.333Z"
+  "words": 900,
+  "createdAt": "2026-12-03T15:59:36.691Z"
 }
