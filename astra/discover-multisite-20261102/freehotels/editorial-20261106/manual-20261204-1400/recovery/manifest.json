@@ -1,0 +1,1033 @@
+{
+  "date": "2026-12-05",
+  "records": [
+    {
+      "path": "/de/land/andorra/",
+      "kind": "country_archive",
+      "count": 99,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/argentinien/",
+      "kind": "country_archive",
+      "count": 113,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/belgien/",
+      "kind": "country_archive",
+      "count": 587,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/daenemark/",
+      "kind": "country_archive",
+      "count": 109,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/estland/",
+      "kind": "country_archive",
+      "count": 95,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/finnland/",
+      "kind": "country_archive",
+      "count": 76,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/frankreich/",
+      "kind": "country_archive",
+      "count": 2334,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/griechenland/",
+      "kind": "country_archive",
+      "count": 584,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/grossbritannien/",
+      "kind": "country_archive",
+      "count": 1494,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/irland/",
+      "kind": "country_archive",
+      "count": 455,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/italien/",
+      "kind": "country_archive",
+      "count": 2812,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/lettland/",
+      "kind": "country_archive",
+      "count": 138,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/litauen/",
+      "kind": "country_archive",
+      "count": 143,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/niederlande/",
+      "kind": "country_archive",
+      "count": 668,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/norwegen/",
+      "kind": "country_archive",
+      "count": 127,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/oesterreich/",
+      "kind": "country_archive",
+      "count": 1096,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/polen/",
+      "kind": "country_archive",
+      "count": 696,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/portugal/",
+      "kind": "country_archive",
+      "count": 646,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/rumaenien/",
+      "kind": "country_archive",
+      "count": 317,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/schweden/",
+      "kind": "country_archive",
+      "count": 305,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/schweiz/",
+      "kind": "country_archive",
+      "count": 817,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/slowenien/",
+      "kind": "country_archive",
+      "count": 76,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/spanien/",
+      "kind": "country_archive",
+      "count": 2310,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/tschechische_republik/",
+      "kind": "country_archive",
+      "count": 612,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/ungarn/",
+      "kind": "country_archive",
+      "count": 457,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/baden-wuerttemberg/",
+      "kind": "state_archive_selection",
+      "count": 388,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/bayern/",
+      "kind": "state_archive_selection",
+      "count": 615,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/brandenburg/",
+      "kind": "state_archive_selection",
+      "count": 79,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/bremen/",
+      "kind": "state_archive_selection",
+      "count": 66,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/hessen/",
+      "kind": "state_archive_selection",
+      "count": 351,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/mecklenburg-vorpommern/",
+      "kind": "state_archive_selection",
+      "count": 136,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/niedersachsen/",
+      "kind": "state_archive_selection",
+      "count": 241,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/nordrhein-westfalen/",
+      "kind": "state_archive_selection",
+      "count": 641,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/rheinland-pfalz/",
+      "kind": "state_archive_selection",
+      "count": 192,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/saarland/",
+      "kind": "state_archive_selection",
+      "count": 25,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/sachsen-anhalt/",
+      "kind": "state_archive_selection",
+      "count": 104,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/sachsen/",
+      "kind": "state_archive_selection",
+      "count": 269,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/schleswig-holstein/",
+      "kind": "state_archive_selection",
+      "count": 144,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/land/deutschland/thueringen/",
+      "kind": "state_archive_selection",
+      "count": 109,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/bremen/",
+      "kind": "english_city_archive",
+      "count": 57,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/budapest/",
+      "kind": "english_city_archive",
+      "count": 252,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/dresden/",
+      "kind": "english_city_archive",
+      "count": 123,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/hannover/",
+      "kind": "english_city_archive",
+      "count": 96,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/krakow/",
+      "kind": "english_city_archive",
+      "count": 188,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/nuremberg/",
+      "kind": "english_city_archive",
+      "count": 89,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/prague/",
+      "kind": "english_city_archive",
+      "count": 384,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/riga/",
+      "kind": "english_city_archive",
+      "count": 99,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/stuttgart/",
+      "kind": "english_city_archive",
+      "count": 94,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/tallinn/",
+      "kind": "english_city_archive",
+      "count": 62,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/vienna/",
+      "kind": "english_city_archive",
+      "count": 283,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/vilnius/",
+      "kind": "english_city_archive",
+      "count": 70,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/warsaw/",
+      "kind": "english_city_archive",
+      "count": 68,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/cologne/133.html",
+      "kind": "identity_candidate_unverified",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/frankfurt/14.html",
+      "kind": "identity_candidate_unverified",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/leipzig/329.html",
+      "kind": "identity_candidate_unverified",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/munich/71",
+      "kind": "identity_candidate_unverified",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/napoli/17914",
+      "kind": "identity_candidate_unverified",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/country/germany/",
+      "kind": "english_country_archive",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/continent/europe/",
+      "kind": "english_continent_archive",
+      "count": 834,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/addhotel",
+      "kind": "replacement_help",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/contactus",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/fairrequest",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/grouprequest",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/help",
+      "kind": "replacement_help",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/helpcalendar.html",
+      "kind": "replacement_help",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/privacy",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/de/tac",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/addhotel",
+      "kind": "replacement_help",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/contactus",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/fairrequest",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/grouprequest",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/help",
+      "kind": "replacement_help",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/privacy",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/tac",
+      "kind": "retired_service_notice",
+      "count": 0,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    },
+    {
+      "path": "/en/sitemaprich",
+      "kind": "english_catalog",
+      "count": 835,
+      "robots": "noindex,follow",
+      "source": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich"
+    }
+  ],
+  "resolution": [
+    {
+      "path": "/de/addhotel",
+      "disposition": "replacement_help",
+      "target": "/de/addhotel",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/berlin/traveldata?hotelid=45",
+      "disposition": "existing_public_resolution",
+      "target": "/de/berlin/45.html"
+    },
+    {
+      "path": "/de/contactus",
+      "disposition": "retired_service_notice",
+      "target": "/de/contactus",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/contactus?impressum=true",
+      "disposition": "retired_service_notice",
+      "target": "/de/contactus",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/fairrequest",
+      "disposition": "retired_service_notice",
+      "target": "/de/fairrequest",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/fairrequest?new=true",
+      "disposition": "retired_service_notice",
+      "target": "/de/fairrequest",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/frankfurt/traveldata?hotelid=14&",
+      "disposition": "existing_public_resolution",
+      "target": "/de/frankfurt/14.html"
+    },
+    {
+      "path": "/de/grouprequest",
+      "disposition": "retired_service_notice",
+      "target": "/de/grouprequest",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/grouprequest?new=true",
+      "disposition": "retired_service_notice",
+      "target": "/de/grouprequest",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/help",
+      "disposition": "replacement_help",
+      "target": "/de/help",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/help?new=true",
+      "disposition": "replacement_help",
+      "target": "/de/help",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/helpcalendar.html",
+      "disposition": "replacement_help",
+      "target": "/de/helpcalendar.html",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/koeln/en/cologne/133.html",
+      "disposition": "existing_public_resolution",
+      "target": "/de/koeln/133.html"
+    },
+    {
+      "path": "/de/koeln/traveldata?hotelid=133",
+      "disposition": "existing_public_resolution",
+      "target": "/de/koeln/133.html"
+    },
+    {
+      "path": "/de/land/andorra/",
+      "disposition": "country_archive",
+      "target": "/de/land/andorra/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/argentinien/",
+      "disposition": "country_archive",
+      "target": "/de/land/argentinien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/belgien/",
+      "disposition": "country_archive",
+      "target": "/de/land/belgien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/daenemark/",
+      "disposition": "country_archive",
+      "target": "/de/land/daenemark/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/baden-wuerttemberg/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/baden-wuerttemberg/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/bayern/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/bayern/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/brandenburg/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/brandenburg/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/bremen/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/bremen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/hessen/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/hessen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/mecklenburg-vorpommern/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/mecklenburg-vorpommern/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/niedersachsen/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/niedersachsen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/nordrhein-westfalen/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/nordrhein-westfalen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/rheinland-pfalz/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/rheinland-pfalz/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/saarland/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/saarland/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/sachsen-anhalt/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/sachsen-anhalt/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/sachsen/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/sachsen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/schleswig-holstein/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/schleswig-holstein/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/deutschland/thueringen/",
+      "disposition": "state_archive_selection",
+      "target": "/de/land/deutschland/thueringen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/estland/",
+      "disposition": "country_archive",
+      "target": "/de/land/estland/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/finnland/",
+      "disposition": "country_archive",
+      "target": "/de/land/finnland/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/frankreich/",
+      "disposition": "country_archive",
+      "target": "/de/land/frankreich/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/griechenland/",
+      "disposition": "country_archive",
+      "target": "/de/land/griechenland/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/grossbritannien/",
+      "disposition": "country_archive",
+      "target": "/de/land/grossbritannien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/irland/",
+      "disposition": "country_archive",
+      "target": "/de/land/irland/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/italien/",
+      "disposition": "country_archive",
+      "target": "/de/land/italien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/lettland/",
+      "disposition": "country_archive",
+      "target": "/de/land/lettland/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/litauen/",
+      "disposition": "country_archive",
+      "target": "/de/land/litauen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/niederlande/",
+      "disposition": "country_archive",
+      "target": "/de/land/niederlande/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/norwegen/",
+      "disposition": "country_archive",
+      "target": "/de/land/norwegen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/oesterreich/",
+      "disposition": "country_archive",
+      "target": "/de/land/oesterreich/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/polen/",
+      "disposition": "country_archive",
+      "target": "/de/land/polen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/portugal/",
+      "disposition": "country_archive",
+      "target": "/de/land/portugal/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/rumaenien/",
+      "disposition": "country_archive",
+      "target": "/de/land/rumaenien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/schweden/",
+      "disposition": "country_archive",
+      "target": "/de/land/schweden/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/schweiz/",
+      "disposition": "country_archive",
+      "target": "/de/land/schweiz/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/slowenien/",
+      "disposition": "country_archive",
+      "target": "/de/land/slowenien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/spanien/",
+      "disposition": "country_archive",
+      "target": "/de/land/spanien/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/tschechische_republik/",
+      "disposition": "country_archive",
+      "target": "/de/land/tschechische_republik/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/land/ungarn/",
+      "disposition": "country_archive",
+      "target": "/de/land/ungarn/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/privacy",
+      "disposition": "retired_service_notice",
+      "target": "/de/privacy",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/de/tac",
+      "disposition": "retired_service_notice",
+      "target": "/de/tac",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/addhotel",
+      "disposition": "replacement_help",
+      "target": "/en/addhotel",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/berlin/traveldata?hotelid=45",
+      "disposition": "existing_public_resolution",
+      "target": "/en/berlin/45.html"
+    },
+    {
+      "path": "/en/bremen/",
+      "disposition": "english_city_archive",
+      "target": "/en/bremen/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/budapest/",
+      "disposition": "english_city_archive",
+      "target": "/en/budapest/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/cologne/133.html",
+      "disposition": "identity_candidate_unverified",
+      "target": "/en/cologne/133.html",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/contactus?impressum=true",
+      "disposition": "retired_service_notice",
+      "target": "/en/contactus",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/continent/europe/",
+      "disposition": "english_continent_archive",
+      "target": "/en/continent/europe/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/country/germany/",
+      "disposition": "english_country_archive",
+      "target": "/en/country/germany/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/dresden/",
+      "disposition": "english_city_archive",
+      "target": "/en/dresden/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/fairrequest?new=true",
+      "disposition": "retired_service_notice",
+      "target": "/en/fairrequest",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/frankfurt/14.html",
+      "disposition": "identity_candidate_unverified",
+      "target": "/en/frankfurt/14.html",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/grouprequest?new=true",
+      "disposition": "retired_service_notice",
+      "target": "/en/grouprequest",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/hannover/",
+      "disposition": "english_city_archive",
+      "target": "/en/hannover/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/help",
+      "disposition": "replacement_help",
+      "target": "/en/help",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/krakow/",
+      "disposition": "english_city_archive",
+      "target": "/en/krakow/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/leipzig/329.html",
+      "disposition": "identity_candidate_unverified",
+      "target": "/en/leipzig/329.html",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/munich/71",
+      "disposition": "identity_candidate_unverified",
+      "target": "/en/munich/71",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/napoli/17914",
+      "disposition": "identity_candidate_unverified",
+      "target": "/en/napoli/17914",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/nuremberg/",
+      "disposition": "english_city_archive",
+      "target": "/en/nuremberg/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/prague/",
+      "disposition": "english_city_archive",
+      "target": "/en/prague/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/privacy",
+      "disposition": "retired_service_notice",
+      "target": "/en/privacy",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/riga/",
+      "disposition": "english_city_archive",
+      "target": "/en/riga/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/sitemaprich",
+      "disposition": "english_catalog",
+      "target": "/en/sitemaprich",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/stuttgart/",
+      "disposition": "english_city_archive",
+      "target": "/en/stuttgart/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/tac",
+      "disposition": "retired_service_notice",
+      "target": "/en/tac",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/tallinn/",
+      "disposition": "english_city_archive",
+      "target": "/en/tallinn/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/vienna/",
+      "disposition": "english_city_archive",
+      "target": "/en/vienna/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/vilnius/",
+      "disposition": "english_city_archive",
+      "target": "/en/vilnius/",
+      "robots": "noindex,follow"
+    },
+    {
+      "path": "/en/warsaw/",
+      "disposition": "english_city_archive",
+      "target": "/en/warsaw/",
+      "robots": "noindex,follow"
+    }
+  ],
+  "scope": "All 84 residual historical paths assigned to actual existing destinations or reconstructed archival/assistance pages; original texts not asserted, noindex retained, current hotel identities not certified.",
+  "sourceCommit": "962743eb2d973140db1ff73e0ca7363ee924b37f"
+}
