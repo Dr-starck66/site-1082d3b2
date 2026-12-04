@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "scope": "Four individually sourced property profiles, not mass indexing; no invented availability or review. Distinguish current name/address match from continuous ownership.",
+  "oldSitemapCount": 31,
+  "newSitemapCount": 35,
+  "profiles": [
+    {
+      "path": "/de/aachen/1046",
+      "name": "Mercure Hotel Aachen am Dom",
+      "address": "Peterstraße 1, 52062 Aachen, Deutschland",
+      "official": "https://all.accor.com/hotel/5326/index.de.shtml",
+      "independent": "https://www.aachen-tourismus.de/aachen/ukv/house/TUR00020110002125190?lang=en",
+      "archive": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich",
+      "wordCount": 364
+    },
+    {
+      "path": "/de/aachen/3292",
+      "name": "Aquis Grana Cityhotel",
+      "address": "Büchel 32 / Buchkremerstraße, 52062 Aachen, Deutschland",
+      "official": "https://www.hotel-aquis-grana.de/de/hotel",
+      "independent": "https://www.aachen-tourismus.de/aachen/ukv/house/TUR00020110002110130?lang=en",
+      "archive": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich",
+      "wordCount": 368
+    },
+    {
+      "path": "/de/frankfurt/691",
+      "name": "Hotel Royal Frankfurt",
+      "address": "Wallstraße 17, 60594 Frankfurt am Main, Deutschland",
+      "official": "https://hotel-royal-frankfurt.net/",
+      "independent": "https://www.frankfurt-sachsenhausen.de/bb2.php?action=pjActionView&controller=pjListings&id=49",
+      "archive": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich",
+      "wordCount": 355
+    },
+    {
+      "path": "/de/hirschberg_im_riesengebirge/11225",
+      "name": "Pałac Paulinum",
+      "address": "Nowowiejska 62, 58-500 Jelenia Góra, Polen",
+      "official": "https://www.paulinum.pl/en",
+      "independent": "https://www.google.com/travel/hotels/entity/ChgIxJ_E3NqXgNmKARoLL2cvMTIydGNycWMQAQ",
+      "archive": "https://web.archive.org/web/20120911183541id_/http://www.freehotels.info/de/sitemaprich",
+      "wordCount": 366
+    }
+  ],
+  "status": "SOURCE_VALIDATED_PUBLIC_NOT_YET_VERIFIED"
+}
