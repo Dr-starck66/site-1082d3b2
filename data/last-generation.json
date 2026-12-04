@@ -1,41 +1,42 @@
 {
   "slot": {
-    "id": "reactive-midday",
+    "id": "reactive-evening",
     "kind": "reactive",
     "targetWords": [
       700,
       1200
     ],
     "categories": [
-      "credit-debt",
-      "banking-fees",
-      "tax-money"
+      "insurance-claims",
+      "travel-refunds",
+      "consumer-rights",
+      "refunds"
     ]
   },
   "provider": "github-copilot-cli",
   "topic": {
-    "title": "FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
-    "category": "credit-debt"
+    "title": "FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+    "category": "refunds"
   },
-  "slug": "ftc-highlights-efforts-to-combat-imposter-scams-and-protect-consumers",
-  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-highlights-efforts-to-combat-imposter-scams-and-protect-consumers.md",
+  "slug": "ftc-and-states-sue-toast-over-alleged-fees-and-subscription-practices",
+  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-and-states-sue-toast-over-alleged-fees-and-subscription-practices.md",
   "evidence": [
     {
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-highlights-efforts-combat-imposter-scams-protect-consumers",
-      "sha256": "33c58abc2affec8407f423c210159b7a5e90cd5d45e47fcefc9e738ac778d090",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription",
+      "sha256": "4d1b3f1443e76e5146c2ed867a0bbb05bf0500acedc6124c70bbac2ff209e5f1",
       "official": true
     },
     {
-      "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/",
-      "sha256": "936a21f3a0682a0157b5da5af0d7fabe112eab5f73404e55aea281a4ec702479",
+      "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/",
+      "sha256": "4ff9dc7e36c91e144bd6b387668aa3d79e1823c266fedef02a0298a57d06a335",
       "official": true
     },
     {
-      "url": "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
-      "sha256": "c2376fe5bf36a79723f831f87d06a8952c7c4cf3db1bef5064dc9fca4837e57e",
+      "url": "https://consumer.ftc.gov/",
+      "sha256": "b5f1829275c57a7fdab0a64cbfbf75736386a570b25d7b2381dddfded92a3caa",
       "official": true
     }
   ],
-  "words": 900,
-  "createdAt": "2026-12-03T15:59:36.691Z"
+  "words": 769,
+  "createdAt": "2026-12-04T21:33:19.159Z"
 }

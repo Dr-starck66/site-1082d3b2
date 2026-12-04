@@ -1,55 +1,52 @@
 ---
 title: "FTC and States Sue Toast Over Alleged Fees and Subscription Practices"
-description: "The FTC and eight states have sued Toast over alleged fees and subscription practices. Here’s what consumers can check—and what the filing doesn’t establish."
-category: "credit-debt"
-published: "2026-10-29T16:54:21.861Z"
-modified: "2026-10-29T16:54:21.928Z"
+description: "A lawsuit targets Toast’s alleged fees and subscription practices. Here’s what restaurant customers should document—and what the announcement doesn’t promise."
+category: "refunds"
+published: "2026-12-04T21:33:19.158Z"
+modified: "2026-12-04T21:33:19.239Z"
 author: "Refund Money Now Desk"
 status: "published"
 content_type: "reactive"
-source_hash: "27c90bd9b623f6143764a511357b1b91ee67c2a7e3d630237deb9c55296273e3-625b2ba843f8aed9f4eb6e0061686edfef0f299df470193231deefa31de12162-41127b16202ed1f4c35c5456c556c8a61b61b0a77d10b3ac2617e1649218db85"
-sources: ["https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription", "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/", "https://www.consumerfinance.gov/consumer-tools/debt-collection/"]
+source_hash: "4d1b3f1443e76e5146c2ed867a0bbb05bf0500acedc6124c70bbac2ff209e5f1-4ff9dc7e36c91e144bd6b387668aa3d79e1823c266fedef02a0298a57d06a335-b5f1829275c57a7fdab0a64cbfbf75736386a570b25d7b2381dddfded92a3caa"
+sources: ["https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription", "https://www.consumerfinance.gov/consumer-tools/credit-cards/", "https://consumer.ftc.gov/"]
 ---
-The Federal Trade Commission and officials from eight states have sued Toast Inc. and affiliated entities, alleging hidden and unauthorized fees, deceptive subscription and cancellation practices, and other unlawful conduct. The agencies also allege the restaurant software and fintech firm deceptively promoted its costs and “24/7/365” customer support. These are allegations in a lawsuit, not findings that Toast broke the law. [S1]
+The Federal Trade Commission and officials from eight states have sued Toast Inc. and affiliated entities, alleging the restaurant software and financial technology company used hidden and unauthorized fees and deceptive subscription and cancellation practices. The announcement describes allegations—not a court finding—and does not announce refunds or a payment program. [S1]
 
-The announcement identifies California’s Los Angeles County Counsel and San Francisco City Attorney, as well as the attorneys general of Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah, among the plaintiffs. The supplied announcement does not provide the lawsuit’s detailed factual allegations, identify specific affected customers, or say what remedy the agencies are seeking. [S1]
-
-That leaves an important practical distinction: the headline names fees, subscriptions and cancellation, but it does not establish that a particular Toast customer was charged improperly—or that a diner’s restaurant bill is involved. If you have an account or payment connected to Toast, check your own records before drawing conclusions from the case. [S1]
+For consumers, the first question is whether this case relates to a charge or subscription you actually had with Toast, rather than a fee charged by a restaurant where you ate. The agency announcement focuses on Toast’s dealings with restaurants; it does not say that diners are eligible for money back. [S1]
 
 ## What changed
 
-The FTC and the state and local officials named in the announcement filed a lawsuit against Toast and affiliated entities on October 29, 2026. The agency describes the case as concerning alleged hidden and unauthorized fees, subscription and cancellation practices, and claims about pricing and customer support. [S1]
+On October 29, 2026, the FTC, the People of the State of California acting through Los Angeles County Counsel and the San Francisco City Attorney, and the attorneys general of Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah filed a lawsuit against Toast and affiliated entities. The agencies allege the company saddled restaurants with hidden and unauthorized fees. [S1]
 
-The announcement does not say whether a court has ruled on the allegations, whether Toast has agreed to resolve the case, or whether customers can seek money through it. It also does not give a filing number, describe a claims process, or announce a refund program. Consumers should not treat the lawsuit itself as proof that they qualify for a refund or other payment. [S1]
+The announcement also says the agencies allege deceptive subscription and cancellation practices, and that Toast deceptively touted its costs and “24/7/365” customer support. It does not provide specific examples of the fees, describe the precise cancellation problems, or give amounts consumers or restaurants may have paid. [S1]
 
-For anyone reviewing a Toast-related charge, the best first step is to identify exactly what the charge is for. Check the merchant name, date, amount and payment method against receipts, account emails and any service agreement you have. If you find a recurring charge, compare it with the subscription terms and cancellation confirmation, if available. Save copies or screenshots of the records you rely on. These steps can help you describe a concern clearly without assuming the lawsuit covers your situation.
+That distinction matters: an agency lawsuit is a step in a legal case, not proof that every allegation is true. The announcement does not say the case has been resolved, identify a settlement, or set out a refund process, payment amount or claim deadline. [S1]
 
 ## What this means for consumers
 
-If you use a service billed by Toast, review the account and billing history for charges you do not recognize, repeated billing after you believe you canceled, or a price that differs from the terms you agreed to. The lawsuit announcement does not spell out which customers or transactions are at issue, so a charge that looks unfamiliar is a reason to investigate—not, by itself, proof of misconduct in your case. [S1]
+If you own or manage a restaurant that used Toast, start by checking whether the complaint’s broad allegations match your own records. Compare invoices and payment statements with the service agreement, any fee disclosures you received, and the dates you signed up for or changed a subscription. Keep copies of cancellation requests and any replies. These records can help you describe what happened without assuming that the lawsuit guarantees a refund. [S1]
 
-Contact the company using contact information from your account or billing documents. Ask what the charge covers, when the subscription began, what cancellation terms applied, and whether the company recorded a cancellation request. If you dispute a charge or cancellation record, explain the specific amount and date, state what you expected based on your records, and keep a copy of the message and any reply. The announcement’s allegation about “24/7/365” support does not verify that support is currently available or establish how any individual request will be handled. [S1]
+If a charge looks unfamiliar, first identify who charged it and what it was for. A Toast-related charge on a restaurant’s account is different from a charge imposed by a restaurant on a diner’s bill; the announcement does not say the lawsuit covers every fee a diner might see. Save the receipt or invoice and contact the business or provider shown on the statement to ask for an itemized explanation. [S1]
 
-If the charge appears on a credit card or bank account, you can also contact the card issuer or bank to ask what options are available for that transaction. Have the statement, receipt and any correspondence ready. This is a practical escalation route, not a guarantee that a payment will be reversed; the supplied case announcement does not explain payment-dispute procedures or outcomes. [S1]
+For a subscription you wanted to cancel, write down when and how you tried, what confirmation you received, and whether later charges appeared. Keep the records together with the original terms or any messages about price and support. The lawsuit raises allegations about subscriptions and cancellation, but the available announcement does not say that every subscriber had the same experience or describe an individual remedy. [S1]
 
-A disputed service charge is not automatically a debt-collection matter. If a collector contacts you about an amount connected to an account, the CFPB says you can use the contact to find out about the debt; a collector is required to provide the creditor’s name, the amount owed and how to dispute the debt. If the collector will not or cannot provide that information, the CFPB says it could be a scam. [S3]
+If you paid for a product or service with a credit card and want to explore your options, the Consumer Financial Protection Bureau’s credit-card page links to guides on disputing a charge and seeking a refund for a product or service. Those resources are a place to learn about the process; they do not establish that a particular dispute will succeed. [S2]
 
-If you are worried that an account or disputed amount has affected your credit, review your credit reports for information you do not recognize. The CFPB recommends checking reports at least once a year and provides guidance on reviewing and disputing errors. A lawsuit announcement alone does not establish that anyone’s credit report contains an error. [S2]
+You can also use the FTC’s consumer advice site to find its fraud-reporting tools. Reporting a concern is separate from making a claim for money, and the supplied FTC materials do not state that filing a report will produce a refund in this case. [S3]
 
 ## What to verify before you act
 
-Use this decision path:
+Before treating a charge as part of this case, work through this short decision path:
 
-- **Is the charge yours?** Match the billing entry to the merchant, service, receipt and account. If the name is unfamiliar, ask the bank or issuer and the company to identify it before assuming it relates to Toast.
-- **Is it recurring or disputed?** Find the subscription terms, billing dates and any cancellation confirmation. Ask the company to explain any mismatch and keep a written record of your request and its response.
-- **Has a collector contacted you?** Ask for the creditor’s name, amount and dispute instructions. The CFPB offers guidance on replying to a debt collector and disputing a debt. [S3]
-- **Does your credit report show an unfamiliar item?** Review the report and use the CFPB’s credit-report guidance to learn how to dispute an error. Requesting your credit reports does not hurt your credit score, according to the CFPB. [S2]
-- **Are you looking for a refund from the lawsuit?** Verify any claimed settlement, refund or enrollment instructions with an official agency source before sharing personal or payment information. The FTC announcement supplied here does not announce a refund program or consumer claims process. [S1]
+- **Identify the account:** Was the charge to your restaurant or business, or was it on a diner’s receipt? The lawsuit announcement describes allegations about Toast’s dealings with restaurants. [S1]
+- **Match the records:** Compare the statement entry with your contract, invoices, receipt and any written price or subscription details. Note what you cannot verify rather than assuming a fee was unauthorized.
+- **Check the cancellation trail:** Save the date and method of each cancellation attempt, any confirmation, and later bills. Ask the provider for a written explanation if charges continued.
+- **Choose a route:** For a credit-card charge, consult the CFPB’s dispute and refund guides; for a broader consumer concern, consult the FTC’s reporting tools. Neither source promises a specific outcome. [S2][S3]
 
-The case is a reason to pay attention to billing terms and keep documentation, not a determination about any individual account. Consumers who cannot resolve a billing concern can consider contacting their bank or card issuer, and people dealing with a collection or credit-report issue can use the CFPB’s consumer resources. [S1][S2][S3]
+Before sharing payment or personal information, make sure you are using an official agency or company channel. Most importantly, do not rely on an unsolicited message claiming you qualify for a Toast refund: the announcement supplied here describes a lawsuit, not a consumer payout program. [S1][S3]
 
 ## Related reading
 
+- [Subscription Charge After Cancellation: A Refund and Dispute Workflow](/article/subscription-charge-after-cancellation-a-refund-and-dispute-workflow)
+- [How to dispute a credit-card charge: a practical evidence-first checklist](/article/how-to-dispute-a-credit-card-charge)
 - [Nuvei to Pay $4.85 Million in FTC Settlement Over Alleged Merchant Fraud](/article/nuvei-to-pay-485-million-in-ftc-settlement-over-alleged-merchant-fraud)
-- [FTC Settlement Targets Nuvei Over Alleged Processing for Fraudulent Merchants](/article/ftc-settlement-targets-nuvei-over-alleged-processing-for-fraudulent-merchants)
-- [Nuvei to Pay $4.85 Million in FTC Settlement Over Merchant Screening](/article/nuvei-to-pay-485-million-in-ftc-settlement-over-merchant-screening)
