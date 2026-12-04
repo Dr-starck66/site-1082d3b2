@@ -1,0 +1,72 @@
+{
+  "brand": "FreeHotels.info",
+  "host": "freehotels.info",
+  "lang": "en",
+  "path": "/en/guides/brussels-eurostar-early-departure-hotel/",
+  "theme": "#143c50",
+  "description": "Compare hotels near Brussels-Midi, Brussels-Central and the airport before an early Eurostar. Check the station walk, access and total cost.",
+  "related": [
+    [
+      "FreeHotels English guides",
+      "/en/"
+    ],
+    [
+      "Hotel arrival and luggage",
+      "/en/guides/early-hotel-arrival-room-ready-luggage-guide/"
+    ],
+    [
+      "Hotel total cost calculator",
+      "/en/tools/hotel-total-cost/"
+    ]
+  ],
+  "sources": [
+    [
+      "Eurostar, When to arrive at the station",
+      "https://www.eurostar.com/uk-en/travel-info/your-trip/check-in"
+    ],
+    [
+      "Eurostar, Assistance at your station",
+      "https://help.eurostar.com/faq/uk-en/question/Where-can-I-find-the-assistance-meeting-points-at-your-stations-and-what-time-do-I-need-to-arrive"
+    ],
+    [
+      "SNCF Connect, Bruxelles-Midi station access and services",
+      "https://www.sncf-connect.com/en-en/stations/bruxelles-midi"
+    ]
+  ],
+  "url": "https://freehotels.info/en/guides/brussels-eurostar-early-departure-hotel/",
+  "assetPath": "/assets/editorial-20261204/brussels-eurostar-early-departure-hotel/",
+  "asset": "https://freehotels.info/assets/editorial-20261204/brussels-eurostar-early-departure-hotel/",
+  "routeFiles": {
+    "/en/guides/brussels-eurostar-early-departure-hotel/": "index.html",
+    "/": "home.html",
+    "/sitemap-editorial.xml": "sitemap.xml",
+    "/sitemap.xml": "sitemap-index.xml",
+    "/en/": "hub.html"
+  },
+  "checks": {
+    "wordCount": 1587,
+    "sourceSha256": "c4706d791e163b6454c36ce57aa82250267cacfad3644082ea0fcfaeb9081e95",
+    "sourceLinks": 3,
+    "images": 3,
+    "distinctAssets": true,
+    "homeLinksBefore": 47,
+    "sitemapUrlsBefore": 30,
+    "sitemapChildrenBefore": 2
+  },
+  "verificationSitemap": "/sitemap-editorial.xml",
+  "redirects": {
+    "/en/guides/": "/en/",
+    "/en/guides/connecting-adjoining-hotel-rooms-confirmation-guide": "/en/guides/connecting-adjoining-hotel-rooms-confirmation-guide/",
+    "/en/guides/connecting-adjoining-hotel-rooms-confirmation-guide.html": "/en/guides/connecting-adjoining-hotel-rooms-confirmation-guide/",
+    "/en/guides/early-hotel-arrival-room-ready-luggage-guide": "/en/guides/early-hotel-arrival-room-ready-luggage-guide/",
+    "/en/guides/early-hotel-arrival-room-ready-luggage-guide.html": "/en/guides/early-hotel-arrival-room-ready-luggage-guide/",
+    "/en/guides/hotel-card-payment-currency-conversion-dcc-guide": "/en/guides/hotel-card-payment-currency-conversion-dcc-guide/",
+    "/en/guides/hotel-card-payment-currency-conversion-dcc-guide.html": "/en/guides/hotel-card-payment-currency-conversion-dcc-guide/",
+    "/en/guides/brussels-eurostar-early-departure-hotel": "/en/guides/brussels-eurostar-early-departure-hotel/",
+    "/en/guides/brussels-eurostar-early-departure-hotel.html": "/en/guides/brussels-eurostar-early-departure-hotel/"
+  },
+  "title": "Where to stay before an early Eurostar from Brussels-Midi",
+  "mode": "MANUAL",
+  "editorialProfile": "14:00 Europe/Paris",
+  "date": "2026-12-04"
+}
