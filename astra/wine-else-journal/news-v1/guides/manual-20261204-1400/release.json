@@ -1,0 +1,58 @@
+{
+  "brand": "WINE ELSE",
+  "host": "else.wine",
+  "lang": "en",
+  "path": "/blog/guides/cremant-de-limoux-sweetness-holiday-table/",
+  "theme": "#53294a",
+  "description": "Read the sweetness terms on Crémant de Limoux, choose a bottle for your holiday menu and compare brut, extra dry and demi-sec.",
+  "related": [
+    [
+      "WINE ELSE Journal",
+      "/blog/"
+    ],
+    [
+      "Blanquette versus Crémant de Limoux",
+      "/blog/guides/blanquette-vs-cremant-de-limoux-sparkling-wine/"
+    ],
+    [
+      "French wine labels and appellations",
+      "/blog/guides/french-wine-labels-aop-igp/"
+    ]
+  ],
+  "sources": [
+    [
+      "INAO, Crémant de Limoux rosé",
+      "https://www.inao.gouv.fr/produit/cremant-de-limoux-rose-14544"
+    ],
+    [
+      "Syndicat AOC Languedoc, AOP Crémant de Limoux",
+      "https://www.languedoc-aoc.com/appellation/aop-cremant-de-limoux"
+    ],
+    [
+      "EUR-Lex, regulation 2019/33, Annex III",
+      "https://eur-lex.europa.eu/eli/reg_del/2019/33/oj?locale=en"
+    ]
+  ],
+  "url": "https://else.wine/blog/guides/cremant-de-limoux-sweetness-holiday-table/",
+  "assetPath": "/assets/editorial-20261204/cremant-de-limoux-sweetness-holiday-table/",
+  "asset": "https://else.wine/assets/editorial-20261204/cremant-de-limoux-sweetness-holiday-table/",
+  "routeFiles": {
+    "/blog/guides/cremant-de-limoux-sweetness-holiday-table/": "index.html",
+    "/": "home.html",
+    "/sitemap.xml": "sitemap.xml"
+  },
+  "checks": {
+    "wordCount": 1590,
+    "sourceSha256": "22ed4104ec2aeac5620f8fe028da96b9cc1825b3a41ff12993ebe128aef3e90e",
+    "sourceLinks": 3,
+    "images": 3,
+    "distinctAssets": true,
+    "homeLinksBefore": 52,
+    "sitemapUrlsBefore": 42
+  },
+  "verificationSitemap": "/sitemap.xml",
+  "title": "Crémant de Limoux for a holiday table, from brut nature to demi-sec",
+  "mode": "MANUAL",
+  "editorialProfile": "14:00 Europe/Paris",
+  "date": "2026-12-04"
+}
