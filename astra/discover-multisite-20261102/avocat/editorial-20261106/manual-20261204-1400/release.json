@@ -1,0 +1,54 @@
+{
+  "brand": "Avocat Belgique",
+  "host": "avocat-belgique.com",
+  "lang": "fr-BE",
+  "path": "/guides/conciliation-juge-de-paix-belgique-preparer-audience/",
+  "theme": "#173e43",
+  "description": "Quel greffe contacter, quelles pièces préparer et que vérifier dans l’accord ? Un guide de la conciliation devant le juge de paix en Belgique.",
+  "related": [
+    [
+      "Trouver un avocat",
+      "/guides/trouver-un-avocat/"
+    ],
+    [
+      "Aide juridique et avocat pro deo",
+      "/guides/avocat-pro-deo/"
+    ]
+  ],
+  "sources": [
+    [
+      "Cours et Tribunaux, Justice de paix et conciliation",
+      "https://tribunaux-rechtbanken.be/fr/le-systeme-judiciaire-belge/justice-de-paix"
+    ],
+    [
+      "SPF Justice, annuaire de compétence territoriale",
+      "https://competence-territoriale.just.fgov.be/"
+    ],
+    [
+      "Code judiciaire belge, articles 731 et suivants",
+      "https://refli.be/fr/lex/1967101055"
+    ]
+  ],
+  "url": "https://avocat-belgique.com/guides/conciliation-juge-de-paix-belgique-preparer-audience/",
+  "assetPath": "/assets/editorial-20261204/conciliation-juge-de-paix-belgique-preparer-audience/",
+  "asset": "https://avocat-belgique.com/assets/editorial-20261204/conciliation-juge-de-paix-belgique-preparer-audience/",
+  "routeFiles": {
+    "/guides/conciliation-juge-de-paix-belgique-preparer-audience/": "index.html",
+    "/": "home.html",
+    "/sitemap.xml": "sitemap.xml"
+  },
+  "checks": {
+    "wordCount": 1537,
+    "sourceSha256": "9f8dceb735b02c6f40a9d123ffbfec9e7102d5aa8f2aae4fce89df89456fb93b",
+    "sourceLinks": 3,
+    "images": 3,
+    "distinctAssets": true,
+    "homeLinksBefore": 86,
+    "sitemapUrlsBefore": 207
+  },
+  "verificationSitemap": "/sitemap.xml",
+  "title": "Conciliation devant le juge de paix en Belgique, de la demande à l’accord",
+  "mode": "MANUAL",
+  "editorialProfile": "14:00 Europe/Paris",
+  "date": "2026-12-04"
+}
