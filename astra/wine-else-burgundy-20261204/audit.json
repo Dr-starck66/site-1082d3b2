@@ -1,0 +1,49 @@
+{
+  "keyword": "pinot noir wine burgundy",
+  "volume": 12100,
+  "difficulty": 10,
+  "market": "US",
+  "source": "Ubersuggest match_keywords",
+  "date": "2026-12-04",
+  "audit": [
+    {
+      "slug": "burgundy-pinot-noir-guide",
+      "words": 2391,
+      "links": 4,
+      "images": 3,
+      "cover": "cote-de-beaune"
+    },
+    {
+      "slug": "burgundy-pinot-noir-taste",
+      "words": 2325,
+      "links": 4,
+      "images": 3,
+      "cover": "red-burgundy-glass"
+    },
+    {
+      "slug": "burgundy-pinot-noir-appellations",
+      "words": 2281,
+      "links": 4,
+      "images": 3,
+      "cover": "clos-de-vougeot"
+    },
+    {
+      "slug": "burgundy-pinot-noir-buying-guide",
+      "words": 2269,
+      "links": 4,
+      "images": 3,
+      "cover": "pinot-vines"
+    },
+    {
+      "slug": "burgundy-pinot-noir-food-pairing",
+      "words": 2334,
+      "links": 4,
+      "images": 3,
+      "cover": "beef-bourguignon"
+    }
+  ],
+  "oldSitemapCounts": [
+    48,
+    47
+  ]
+}
