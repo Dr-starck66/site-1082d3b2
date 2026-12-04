@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-05",
+  "guides": [
+    {
+      "path": "/de/land/frankreich/",
+      "sourceFile": "recovery/de/land/frankreich.html",
+      "editorialWords": 262,
+      "sources": [
+        [
+          "Explore France – Reiseziele",
+          "https://www.france.fr/de/reiseziel/"
+        ],
+        [
+          "Explore France – mit der Bahn durch Frankreich",
+          "https://www.france.fr/de/artikel/mit-dem-zug-in-frankreich-unterwegs%20/"
+        ],
+        [
+          "Explore France – Bahnroute Dijon, Lyon, Nizza",
+          "https://www.france.fr/de/reiseroute/parcours-hyper-gourmand-france/"
+        ]
+      ],
+      "archiveLinksPreserved": 2373
+    },
+    {
+      "path": "/de/land/spanien/",
+      "sourceFile": "recovery/de/land/spanien.html",
+      "editorialWords": 298,
+      "sources": [
+        [
+          "Spanisches Tourismusamt – Hochgeschwindigkeitszüge",
+          "https://www.spain.info/de/route/reise-zuege-geschwindigkeit-spanien/"
+        ],
+        [
+          "Spanisches Tourismusamt – Verkehrsmittel",
+          "https://www.spain.info/de/sich-bewegen/"
+        ],
+        [
+          "Spanisches Tourismusamt – Reiseziele",
+          "https://www.spain.info/de/reiseziele/"
+        ]
+      ],
+      "archiveLinksPreserved": 2360
+    },
+    {
+      "path": "/de/land/oesterreich/",
+      "sourceFile": "recovery/de/land/oesterreich.html",
+      "editorialWords": 268,
+      "sources": [
+        [
+          "Österreich Werbung – Anreise mit der Bahn",
+          "https://www.austria.info/de-de/empfehlungen/anreise-mit-der-bahn/"
+        ],
+        [
+          "Österreich Werbung – Bahnreise nach Österreich",
+          "https://www.austria.info/de-de/planung/anreise-mit-bahn/"
+        ],
+        [
+          "Österreich Werbung – Rundreise auf der Weststrecke",
+          "https://www.austria.info/de-at/inspiration/rundreise-mit-bahn/"
+        ]
+      ],
+      "archiveLinksPreserved": 1167
+    },
+    {
+      "path": "/en/bremen/",
+      "sourceFile": "recovery/en/bremen.html",
+      "editorialWords": 258,
+      "sources": [
+        [
+          "Bremen Tourism – Schnoor",
+          "https://www.bremen.eu/tourism/sights/schnoor-quarter"
+        ],
+        [
+          "Bremen Tourism – city and airport connection",
+          "https://www.bremen.eu/tourism/this-is-bremen"
+        ],
+        [
+          "German National Tourist Board – Bremen",
+          "https://www.germany.travel/en/cities-culture/bremen.html"
+        ]
+      ],
+      "archiveLinksPreserved": 66
+    },
+    {
+      "path": "/en/hannover/",
+      "sourceFile": "recovery/en/hannover.html",
+      "editorialWords": 248,
+      "sources": [
+        [
+          "Hannover Tourism – city centre",
+          "https://www.hannover-tourismus.de/en/neighbourhood/centre/"
+        ],
+        [
+          "Hannover Tourism – Herrenhausen",
+          "https://www.hannover-tourismus.de/en/neighbourhood/herrenhausen/"
+        ],
+        [
+          "Hannover Tourism – tourist information at the station",
+          "https://www.hannover-tourismus.de/en/tourist-information-hanover/"
+        ]
+      ],
+      "archiveLinksPreserved": 105
+    },
+    {
+      "path": "/en/nuremberg/",
+      "sourceFile": "recovery/en/nuremberg.html",
+      "editorialWords": 252,
+      "sources": [
+        [
+          "Nuremberg Tourism – arrival by train",
+          "https://tourismus.nuernberg.de/en/information/arrival/by-train/"
+        ],
+        [
+          "VGN – airport U2",
+          "https://live.vgn.de/en/getting-around/nuernberg-airport/"
+        ],
+        [
+          "VAG – trade fair visitors and business travellers",
+          "https://www.vag.de/en/mobility-for-all/business-travellers"
+        ]
+      ],
+      "archiveLinksPreserved": 98
+    }
+  ],
+  "oldSitemapCount": 35,
+  "newSitemapCount": 41,
+  "status": "SOURCE_CHECKS_PASSED_PUBLIC_PENDING"
+}
