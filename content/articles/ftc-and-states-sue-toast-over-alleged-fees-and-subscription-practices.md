@@ -1,48 +1,46 @@
 ---
 title: "FTC and States Sue Toast Over Alleged Fees and Subscription Practices"
-description: "The FTC and seven states have sued Toast over alleged hidden fees and subscription practices; the filing is not a refund order."
+description: "FTC and state enforcers sued Toast over alleged restaurant fees and subscription practices. Here’s what operators and customers can verify before responding."
 category: "refunds"
-published: "2026-12-04T23:21:40.452Z"
-modified: "2026-12-04T23:21:40.525Z"
+published: "2026-12-05T21:23:42.057Z"
+modified: "2026-12-05T21:23:42.156Z"
 author: "Refund Money Now Desk"
 status: "published"
 content_type: "reactive"
-source_hash: "8651355a4fbda9c41e33065e22be5fb77bb4cd0d2418c1098f11441e2e6a7219-4ff9dc7e36c91e144bd6b387668aa3d79e1823c266fedef02a0298a57d06a335-b5f1829275c57a7fdab0a64cbfbf75736386a570b25d7b2381dddfded92a3caa"
+source_hash: "6f5e8311d294052956ea40901f5658d128d281d5c4e2729221b2facc753a0072-4ff9dc7e36c91e144bd6b387668aa3d79e1823c266fedef02a0298a57d06a335-b5f1829275c57a7fdab0a64cbfbf75736386a570b25d7b2381dddfded92a3caa"
 sources: ["https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription", "https://www.consumerfinance.gov/consumer-tools/credit-cards/", "https://consumer.ftc.gov/"]
 ---
-The Federal Trade Commission and state and local officials have sued Toast Inc. and affiliated entities, alleging the restaurant software and fintech company used hidden or unauthorized fees and deceptive subscription and cancellation practices. The lawsuit is an allegation, not a finding that Toast broke the law—and the announcement does not say consumers or businesses will receive refunds. [S1]
-
-For anyone who uses Toast services, the immediate question is not whether the lawsuit guarantees money back. It does not. The practical step is to check what you were told, what you agreed to pay, and what was actually charged, then decide whether you have a separate billing or cancellation concern to raise with the company. [S1]
-
 ## What changed
 
-On October 29, 2026, the FTC, the People of the State of California through the Los Angeles County Counsel and San Francisco City Attorney, and attorneys general from Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah filed a lawsuit against Toast Inc. and affiliated entities. The agencies allege the company saddled restaurants with hidden and unauthorized fees and engaged in deceptive subscription and cancellation practices. [S1]
+On October 29, 2026, the Federal Trade Commission and officials from eight states and two California local governments filed a lawsuit against Toast Inc. and affiliated entities. The complaint alleges the restaurant software and financial technology company used hidden and unauthorized fees, deceptive subscription and cancellation practices, and other unlawful conduct. The agencies also allege Toast deceptively promoted its costs and “24/7/365” customer support. These are allegations in a lawsuit, not findings of liability or a court-ordered refund. [S1]
 
-The FTC announcement also says the agencies allege Toast deceptively touted its costs and “24/7/365” customer support. The announcement extract does not explain which fees or subscriptions are at issue, how charges were presented, what cancellation problems customers allegedly encountered, or what evidence supports each claim. Those details matter: the broad allegations do not establish that a particular Toast customer was charged improperly. [S1]
+The public entities named in the release are the FTC; Los Angeles County Counsel and the San Francisco City Attorney, acting for California; and the attorneys general of Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah. The supplied information does not describe the complaint’s specific transactions, name a group of eligible claimants, announce a settlement or say that payments to customers are available. [S1]
 
-A lawsuit is not the same as a court ruling, a settlement, or a refund program. The announcement says the agencies filed suit; it does not announce a decision on the allegations or say that Toast must pay customers. So far, the supplied information gives no claim form, application deadline, payout amount, or eligibility criteria for a refund. [S1]
+That distinction matters for anyone trying to work out whether a particular bill or subscription is connected to the case. The headline describes claims involving fees and subscriptions, but the available release excerpt does not provide a refund process or say what remedy the plaintiffs are seeking. A lawsuit announcement alone is not a notice that a customer qualifies for money back. [S1]
 
 ## What this means for consumers
 
-The announcement describes Toast as a restaurant software and fintech company and frames the fee allegations around restaurants. That makes restaurant operators and other businesses using Toast services the clearest group to review their accounts. It does not establish that diners, or every person who has interacted with a restaurant using Toast, were charged an unlawful fee. [S1]
+The alleged conduct centers on Toast’s business services for restaurants. Restaurant owners and operators who use or have used Toast may want to review their own contracts, invoices and subscription records. The supplied information does not establish that diners’ restaurant bills are part of the allegations, so diners should not assume that a meal charge or tip is covered by this case. [S1]
 
-If you run a business that uses Toast, start by comparing the service or order documents you have with invoices, account statements, and payment records. Look for charges you do not recognize, amounts that differ from what you expected, or recurring billing that continued after you believe you canceled. These are review prompts, not proof of wrongdoing: the announcement does not identify a specific fee or say which customers qualify for relief. [S1]
+If you run a restaurant, start with the charge rather than the lawsuit headline. Compare each disputed line item against the agreement, order or pricing information you received, and note whether it relates to a recurring subscription, a one-time service or something else. Keep copies of invoices and communications, including any cancellation request and response. These records can help you explain a billing concern to the company; they do not establish that Toast violated the law in your particular case. [S1]
 
-Next, match any concern to a concrete record. Note the charge date and amount, the service or subscription involved, what you understood the price to be, and any cancellation request or response you can document. Keep copies of relevant terms, invoices, emails, and support messages. This can help you describe the issue clearly if you contact Toast; it does not guarantee a refund or determine the legal outcome. [S1]
+If the issue is a subscription, write down when you enrolled, what you understood the recurring charge to be, when you tried to cancel and what confirmation you received. If your concern is support or advertised pricing, preserve the material you relied on and the support messages or bills that followed. The FTC release mentions allegations about pricing, subscriptions, cancellations and customer-support claims, but the excerpt does not spell out the company’s specific practices or what an individual customer must prove. [S1]
 
-If you are a diner who noticed an unexpected charge, first check the receipt and contact the restaurant that took your payment to ask what the charge represents. The lawsuit announcement does not say that diners are included in a refund process or that a particular kind of restaurant charge is covered. Avoid treating the news itself as confirmation that your charge was unauthorized. [S1]
+For a charge made with a credit card, the Consumer Financial Protection Bureau lists guides on disputing a charge and seeking a refund for a product or service. Those are resources to consult—not a guarantee that a dispute will succeed, and not a finding that a Toast charge qualifies for a refund. Check the guidance that applies to your card and situation rather than assuming that a deadline or right applies based on this lawsuit. [S2]
 
-If the issue involves a payment made with a credit card, the CFPB’s credit-card resource lists guidance on disputing a charge and getting a refund for a product or service. The supplied CFPB page does not provide the steps, deadlines, or outcome for a Toast-related dispute, so check the current guidance and your card issuer’s instructions before relying on a particular process. [S2]
+A practical order of steps is: first, identify the exact charge and gather the documents; next, ask the company in writing to explain or correct it and keep the reply; then, if it remains unresolved, consult the relevant card issuer’s dispute process or the CFPB’s credit-card resources. The FTC also provides a way to report fraud, but its consumer-advice homepage does not say that an individual report will resolve a billing dispute or result in reimbursement. [S2][S3]
 
 ## What to verify before you act
 
-- **Confirm the charge.** Compare the receipt or invoice with the account or payment record. Identify who billed you and what the charge is for before calling it unauthorized.
-- **Check the agreement and cancellation record.** Find the terms that applied when you signed up, any later notices you received, and proof of when and how you tried to cancel. The lawsuit announcement does not specify which contract terms or cancellation methods are involved. [S1]
-- **Ask the company for an explanation.** Keep the response and write down the date of the contact. State the amount you question and what record you want clarified; do not assume the lawsuit automatically changes your account or stops recurring charges. [S1]
-- **Use the right route for the payment.** For a credit-card purchase, consult the CFPB’s charge-dispute guidance and your issuer’s process. The available source confirms that guidance exists, but does not state a deadline or guarantee a result. [S2]
-- **Do not pay anyone promising a Toast payout based on this filing.** The FTC announcement supplied here describes a lawsuit, not an open refund program, and provides no application link, deadline, or eligibility rules. Verify any claimed program directly with the agency before sharing personal or payment information. [S1]
+Before paying, disputing or cancelling anything, check:
 
-The key distinction is between the agencies’ allegations and your own documented billing issue. Review the records, ask for a specific explanation, and use the relevant payment-provider or agency resources only after verifying their current instructions. The case itself is not a promise of compensation. [S1][S2]
+- **Who was charged:** Is the account yours or your restaurant’s, and does the transaction actually identify Toast or an affiliated entity?
+- **What the charge was for:** Match the date and amount to the invoice, contract, subscription or service record. Do not treat an unrelated restaurant purchase as part of the case just because Toast is named in the news.
+- **What you agreed to:** Find the pricing and subscription terms you received, along with any later notices. The supplied sources do not state what terms applied to your account.
+- **Whether cancellation was requested:** Save the request, its date and any confirmation. Avoid relying only on a recollection of a phone conversation when written records are available.
+- **Which route fits the payment:** If you paid by credit card, consult the CFPB’s charge-dispute and refund guides. If not, the cited credit-card resources may not apply to your payment method. [S1][S2]
+
+Do not treat the lawsuit as an official refund application, and be cautious of anyone who claims they can secure a Toast-related payout for an upfront fee. The FTC source supplied here announces enforcement action; it does not announce a consumer claims administrator, a payout amount or a filing deadline. For now, rely on records tied to your own account and consult the appropriate payment provider or consumer-protection resource for the next step. [S1][S3]
 
 ## Related reading
 

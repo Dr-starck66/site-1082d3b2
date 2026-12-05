@@ -23,7 +23,7 @@
   "evidence": [
     {
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription",
-      "sha256": "8651355a4fbda9c41e33065e22be5fb77bb4cd0d2418c1098f11441e2e6a7219",
+      "sha256": "6f5e8311d294052956ea40901f5658d128d281d5c4e2729221b2facc753a0072",
       "official": true
     },
     {
@@ -37,6 +37,6 @@
       "official": true
     }
   ],
-  "words": 898,
-  "createdAt": "2026-12-04T23:21:40.452Z"
+  "words": 832,
+  "createdAt": "2026-12-05T21:23:42.058Z"
 }
