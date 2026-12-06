@@ -1,29 +1,69 @@
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {collectEvidence,choosePillar,chooseSlot,discoverReactive,fallbackSources,normalizeUrlList,slugify,writeArticle,wordCount} from './lib/editorial.mjs';
+import {collectEvidence,chooseSlot,discoverReactive,fallbackSources,normalizeUrlList,slugify,writeArticle,wordCount,readSeeds,publishedIndex,isDuplicate,monetizeScore} from './lib/editorial.mjs';
 
 const key=process.env.GEMINI_API_KEY||'';
 const model=process.env.GEMINI_MODEL||'gemini-2.5-flash';
 
 const slot=chooseSlot();
-let topic;
-if(slot.kind==='pillar'){
-  const seed=choosePillar(slot);
-  if(!seed){console.error('No unused pillar seed is available for this slot.');process.exit(3)}
-  topic={...seed,sourceTitle:seed.title,sourceSummary:'Evergreen evidence-first consumer money guide.'};
-}else{
-  const discovered=await discoverReactive(slot);
-  const pick=discovered[0];
-  if(!pick){console.error('No sufficiently fresh reactive topic was discovered from official feeds. FAIL CLOSED.');process.exit(4)}
-  topic={title:pick.title,category:pick.category,keywords:[pick.title],sources:[pick.url,...(fallbackSources[pick.category]||[])],sourceTitle:pick.title,sourceSummary:pick.summary,published:pick.published};
+const index=publishedIndex();
+const alternateSources={
+  'insurance-claims':['https://content.naic.org/consumer/how-to-file-complaint','https://content.naic.org/article/how-do-i-file-complaint-against-my-insurance-company','https://content.naic.org/article/how-file-complaint-and-research-complaints-against-insurance-carriers'],
+  refunds:['https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/','https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges','https://www.consumerfinance.gov/ask-cfpb/how-can-i-get-a-refund-on-a-product-or-service-i-purchased-with-my-credit-card-en-1969/']
+};
+const candidates=slot.kind==='pillar'
+  ? readSeeds().filter(x=>slot.categories.includes(x.category)&&!isDuplicate(x.title,index))
+      .sort((a,b)=>monetizeScore(b.title)-monetizeScore(a.title))
+      .map(x=>({...x,sourceTitle:x.title,sourceSummary:'Evergreen evidence-first consumer money guide.'}))
+  : (await discoverReactive(slot)).filter(x=>!isDuplicate(x.title,index))
+      .map(x=>({title:x.title,category:x.category,keywords:[x.title],sources:[x.url],sourceTitle:x.title,sourceSummary:x.summary,published:x.published}));
+if(!candidates.length){
+  console.error('NO ELIGIBLE TOPIC: fail closed.');
+  process.exit(slot.kind==='pillar'?3:4);
 }
-
-const candidateSources=normalizeUrlList([...(topic.sources||[]),...(fallbackSources[topic.category]||[])]);
-const evidence=await collectEvidence(candidateSources);
-if(evidence.length<2||!evidence.some(x=>x.official)){
-  console.error(`EVIDENCE COLLECTION FAIL: ${evidence.length} usable sources, official=${evidence.some(x=>x.official)}`);
+// Cache successful fetches only. A failed source may be transient.
+const cache=new Map();
+async function evidenceFor(urls){
+  const normalized=normalizeUrlList(urls);
+  const missing=normalized.filter(url=>!cache.has(url));
+  const results=await Promise.all(missing.map(async url=>{
+    let rows=await collectEvidence([url]);
+    if(!rows.length){
+      await new Promise(resolve=>setTimeout(resolve,750));
+      rows=await collectEvidence([url]);
+    }
+    if(rows.length)cache.set(url,rows[0]);
+    else console.warn('SOURCE UNAVAILABLE:',url);
+    return rows;
+  }));
+  const unique=new Map();
+  for(const row of [...normalized.map(url=>cache.get(url)).filter(Boolean),...results.flat()]){
+    if(!unique.has(row.url)&&![...unique.values()].some(e=>e.sha256===row.sha256))unique.set(row.url,row);
+  }
+  return [...unique.values()];
+}
+let topic,evidence=[];
+for(const candidate of candidates.slice(0,8)){
+  console.log('EVIDENCE ATTEMPT:',candidate.title);
+  if(slot.kind==='reactive'){
+    const primary=await evidenceFor(candidate.sources.slice(0,1));
+    if(!primary.some(x=>x.official)){
+      console.warn('REACTIVE PRIMARY UNAVAILABLE:',candidate.title);
+      continue;
+    }
+  }
+  const sources=[...(candidate.sources||[]),...(fallbackSources[candidate.category]||[]),...(slot.kind==='pillar'?(alternateSources[candidate.category]||[]):[])];
+  const rows=await evidenceFor(sources);
+  if(rows.length>=2&&rows.some(x=>x.official)){
+    topic=candidate;evidence=rows;break;
+  }
+  console.warn('EVIDENCE REJECTED:',candidate.title,rows.length,'usable sources');
+}
+if(!topic){
+  console.error('EVIDENCE COLLECTION FAIL: no eligible topic met the evidence threshold after bounded fallback.');
   process.exit(5);
 }
+console.log('EVIDENCE SELECTED:',topic.title,evidence.length,'distinct sources');
 
 const evidenceText=evidence.map((e,i)=>`SOURCE S${i+1}\nURL: ${e.url}\nEXTRACT:\n${e.text.slice(0,7500)}`).join('\n\n');
 const min=slot.targetWords[0],max=slot.targetWords[1];
