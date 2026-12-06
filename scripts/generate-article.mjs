@@ -94,11 +94,11 @@ Return STRICT JSON only with keys: title, description, body. The description mus
 EVIDENCE:
 ${evidenceText}`;
 
-async function callGemini(){
+async function callGemini(promptText){
   const endpoint=`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`;
   let last;
   for(let attempt=0;attempt<3;attempt++){
-    const r=await fetch(endpoint,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{temperature:0.55,topP:0.9,responseMimeType:'application/json'}})});
+    const r=await fetch(endpoint,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({contents:[{role:'user',parts:[{text:promptText}]}],generationConfig:{temperature:0.55,topP:0.9,responseMimeType:'application/json'}})});
     if(r.ok){
       const data=await r.json();
       return data?.candidates?.[0]?.content?.parts?.map(x=>x.text||'').join('')||'';
@@ -111,8 +111,8 @@ async function callGemini(){
   return '';
 }
 
-function callCopilot(){
-  const r=spawnSync('copilot',['-p',prompt,'-s'],{
+function callCopilot(promptText){
+  const r=spawnSync('copilot',['-p',promptText,'-s'],{
     encoding:'utf8',
     env:process.env,
     maxBuffer:16*1024*1024
@@ -124,38 +124,38 @@ function callCopilot(){
   return (r.stdout||'').trim();
 }
 
-let raw='';
-let provider='';
-if(key){
-  raw=await callGemini();
-  provider='gemini';
+let obj,provider='',slug;
+let feedback='';
+for(let attempt=0;attempt<2;attempt++){
+  const promptText=prompt+'\n\nSTRICT PUBLICATION FILTER: Never use these literal phrases anywhere, even when negated or quoted: guaranteed; always get; definitely entitled; will get your money back; risk-free; in today\'s fast-paced world; delve into; game-changer; navigate the complexities; unlock the power; comprehensive guide; I am your lawyer; I am your financial adviser; we guarantee; our legal advice. Use conditional, precise wording instead.'+(feedback?'\nPrevious draft rejected: '+feedback+'. Return a fresh complete JSON article with all issues corrected.':'');
+  let raw='';
+  if(key){raw=await callGemini(promptText);provider='gemini';}
+  if(!raw&&process.env.GITHUB_TOKEN){raw=callCopilot(promptText);provider='github-copilot-cli';}
+  if(!raw){feedback='no working generator';console.warn('GENERATION ATTEMPT FAILED:',feedback);continue;}
+  let draft;
+  try{draft=JSON.parse(raw)}catch{const m=raw.match(/\{[\s\S]*\}/);if(m)try{draft=JSON.parse(m[0])}catch{}}
+  const bad=[];
+  if(typeof draft?.title!=='string'||typeof draft?.description!=='string'||typeof draft?.body!=='string'||!draft.title.trim()||!draft.description.trim()||!draft.body.trim())bad.push('invalid article JSON');
+  else{
+    const body=draft.body;
+    if(wordCount(body)<Math.floor(min*0.82))bad.push('draft too short');
+    if(/\b(guaranteed|always get|100% guaranteed|definitely entitled|will get your money back|risk[- ]free)\b/i.test(body))bad.push('prohibited certainty language');
+    if(/\b(in today's fast-paced world|delve into|game[- ]changer|navigate the complexities|unlock the power|comprehensive guide)\b/i.test(body))bad.push('generic AI-style phrase');
+    if(/\b(I am your lawyer|I am your financial adviser|we guarantee|our legal advice)\b/i.test(body))bad.push('impermissible professional/promise wording');
+    const refs=[...body.matchAll(/\[S(\d+)\]/g)].map(x=>Number(x[1]));
+    if(!refs.length||refs.some(n=>n<1||n>evidence.length))bad.push('missing or invalid citations');
+    if(!/## What to verify before you act/i.test(body))bad.push('missing verification section');
+    if(slot.kind==='pillar'&&!/^## .*?(checklist|step-by-step)/im.test(body))bad.push('missing practical checklist');
+    if(slot.kind==='reactive'&&(!/## What changed/i.test(body)||!/## What this means for consumers/i.test(body)))bad.push('missing reactive sections');
+    slug=slugify(draft.title);
+    if(!slug||fs.existsSync('content/articles/'+slug+'.md'))bad.push('existing or empty article slug; choose a distinct accurate title without changing the topic');
+  }
+  if(!bad.length){obj=draft;break;}
+  feedback=bad.join('; ');
+  console.warn('DRAFT REJECTED BEFORE WRITE:',feedback);
 }
-if(!raw && process.env.GITHUB_TOKEN){
-  raw=callCopilot();
-  provider='github-copilot-cli';
-}
-if(!raw){
-  console.error('GENERATION FAIL: no working generator is available. Nothing was published.');
-  process.exit(6);
-}
+if(!obj){console.error('GENERATION FAIL CLOSED:',feedback);process.exit(7);}
 
-let obj;
-try{obj=JSON.parse(raw)}
-catch{
-  const m=raw.match(/\{[\s\S]*\}/);
-  if(m)try{obj=JSON.parse(m[0])}catch{}
-}
-if(!obj?.title||!obj?.description||!obj?.body){
-  console.error('Generator did not return valid JSON article. Provider:',provider);
-  console.error(raw.slice(0,1800));
-  process.exit(7);
-}
-if(wordCount(obj.body)<Math.floor(min*0.82)){
-  console.error(`Draft too short: ${wordCount(obj.body)} words`);
-  process.exit(8);
-}
-
-const slug=slugify(obj.title);
 const sourceHash=evidence.map(x=>x.sha256).join('-');
 const file=writeArticle({
   slug,title:obj.title,description:obj.description,category:topic.category,
