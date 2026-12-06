@@ -1,31 +1,25 @@
 {
   "slot": {
-    "id": "reactive-evening",
-    "kind": "reactive",
+    "id": "pillar-am",
+    "kind": "pillar",
     "targetWords": [
-      700,
-      1200
+      1500,
+      2600
     ],
     "categories": [
       "insurance-claims",
-      "travel-refunds",
-      "consumer-rights",
-      "refunds"
+      "refunds",
+      "credit-debt"
     ]
   },
   "provider": "github-copilot-cli",
   "topic": {
-    "title": "FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+    "title": "Credit card dispute denied: how to document the next complaint",
     "category": "refunds"
   },
-  "slug": "ftc-and-states-sue-toast-over-alleged-fees-and-subscription-practices",
-  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/ftc-and-states-sue-toast-over-alleged-fees-and-subscription-practices.md",
+  "slug": "credit-card-dispute-denied-how-to-document-your-next-complaint",
+  "file": "/home/runner/work/site-1082d3b2/site-1082d3b2/content/articles/credit-card-dispute-denied-how-to-document-your-next-complaint.md",
   "evidence": [
-    {
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription",
-      "sha256": "6f5e8311d294052956ea40901f5658d128d281d5c4e2729221b2facc753a0072",
-      "official": true
-    },
     {
       "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/",
       "sha256": "4ff9dc7e36c91e144bd6b387668aa3d79e1823c266fedef02a0298a57d06a335",
@@ -35,8 +29,23 @@
       "url": "https://consumer.ftc.gov/",
       "sha256": "b5f1829275c57a7fdab0a64cbfbf75736386a570b25d7b2381dddfded92a3caa",
       "official": true
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/",
+      "sha256": "399c95ea8272181aeb7716536eb73effd82e1518566e80567d94a24a0214dbe2",
+      "official": true
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges",
+      "sha256": "635c7caf10d16758622e7a86557d941ec3e291782502840a679988764843f4ba",
+      "official": true
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-get-a-refund-on-a-product-or-service-i-purchased-with-my-credit-card-en-1969/",
+      "sha256": "d159190ead5849838a8babb9dddec8f2445fd7e4aabc85b4867c916a7156b4bd",
+      "official": true
     }
   ],
-  "words": 859,
-  "createdAt": "2026-12-05T22:44:24.418Z"
+  "words": 1945,
+  "createdAt": "2026-12-06T02:27:08.101Z"
 }
