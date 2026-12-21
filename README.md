@@ -1,2 +1,2 @@
-# site-1082d3b2
-Static website deployed via Edge Deployer
+# WINE ELSE recovery checkpoint — 2026-12-21
+Backup branch only; do not merge or deploy this tree. Archive contains 68 recovered canonical HTML pages, assets, sitemaps and recovery evidence. SHA-256 archive: ef8c2ec28cecb23469a1d69b7f6c1c93955676bed3b2f1efedfa614712285fdb. See SHA256SUMS.txt inside. Missing URLs are not represented by false pages. No Vercel dependency. Existing production unchanged.
